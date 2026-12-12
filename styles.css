@@ -24,6 +24,11 @@
   --on-dark-fine: #ab9680;
   --on-dark-line: rgba(247, 234, 212, .14);
   --red-bright: #ef6a58;
+  --card-dark: #251011;
+  --card-dark-hover: #301517;
+  --card-dark-border: rgba(239, 106, 88, .38);
+  --card-dark-wash: rgba(239, 106, 88, .12);
+  --card-dark-wash-line: rgba(239, 106, 88, .16);
   --line: rgba(74, 59, 44, .14);
   --line-strong: rgba(74, 59, 44, .24);
   --font: "Inter Tight", "Segoe UI", "Helvetica Neue", Arial, sans-serif;
@@ -645,15 +650,24 @@ svg {
   min-height: 300px;
   flex-direction: column;
   padding: 26px;
-  color: var(--ink);
-  background: var(--card);
+  color: var(--headline);
+  background: var(--card-dark);
+  border: 1px solid var(--on-dark-line);
   border-radius: var(--radius);
-  transition: transform .18s ease, background .18s ease;
+  box-shadow: inset 0 1px 0 rgba(255, 248, 236, .03);
+  transition: transform .18s ease, background .18s ease, border-color .18s ease;
 }
 
 .explore-card:hover {
-  background: var(--card-hover);
+  background: var(--card-dark-hover);
+  border-color: var(--card-dark-border);
   transform: translateY(-3px);
+}
+
+.explore-card .icon-tile {
+  color: var(--red-bright);
+  background: var(--card-dark-wash);
+  box-shadow: inset 0 0 0 1px var(--card-dark-wash-line);
 }
 
 .explore-top {
@@ -669,7 +683,7 @@ svg {
   font-size: 22px;
   font-weight: 700;
   letter-spacing: -.025em;
-  color: var(--ink-strong);
+  color: var(--headline);
 }
 
 .explore-copy {
@@ -677,7 +691,11 @@ svg {
   margin-top: 8px;
   font-size: 14.5px;
   line-height: 1.6;
-  color: var(--muted);
+  color: var(--on-dark-muted);
+}
+
+.explore-card .explore-num {
+  color: var(--on-dark-fine);
 }
 
 .explore-arrow {
@@ -685,7 +703,7 @@ svg {
   padding-top: 22px;
   font-size: 20px;
   line-height: 1;
-  color: var(--red-deep);
+  color: var(--red-bright);
   transition: transform .2s ease;
 }
 
