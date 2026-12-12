@@ -28,7 +28,9 @@
   menu?.querySelectorAll("a").forEach((link) => {
     link.addEventListener("click", () => {
       setMenu(false);
-      const target = document.querySelector(link.getAttribute("href"));
+      const href = link.getAttribute("href") || "";
+      if (!href.startsWith("#")) return;
+      const target = document.querySelector(href);
       if (target) target.focus({ preventScroll: true });
     });
   });

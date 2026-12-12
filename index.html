@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Redvern — A client mod for Flackle</title>
   <meta name="description" content="Plugins, themes and QuickCSS for the Flackle desktop app, with native Android and iOS builds. Free and open source, with no trackers.">
-  <meta name="theme-color" content="#fdf3d8">
+  <meta name="theme-color" content="#fbf1d6">
   <meta name="color-scheme" content="light">
   <link rel="canonical" href="https://redvern.github.io/website/">
   <meta property="og:type" content="website">
@@ -29,9 +29,9 @@
   <noscript>
     <style>
       @media (max-width: 760px) {
-        .nav-links { display: flex; gap: 12px; }
-        .nav-links a { font-size: 10px; }
-        .menu-button { display: none; }
+        .nav-shell { flex-wrap: wrap; height: auto; min-height: var(--nav-h); padding-top: 10px; row-gap: 0; }
+        .nav-links { display: flex; flex-wrap: wrap; width: 100%; gap: 0 14px; margin-left: 0; padding-bottom: 8px; font-size: 10.5px; }
+        .menu-button, .nav-actions { display: none; }
       }
     </style>
   </noscript>
@@ -52,15 +52,16 @@
 
   <header class="site-header" data-header>
     <div class="wrap nav-shell">
-      <a class="brand" href="#top" aria-label="Redvern, home">
+      <a class="brand" href="index.html" aria-label="Redvern, home">
         <img src="assets/mark.svg" alt="" width="1024" height="1024">
         <span>redvern</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
-        <a href="#features">Features</a>
-        <a href="#screens">Screens</a>
-        <a href="#download">Download</a>
-        <a href="#faq">FAQ</a>
+        <a href="features.html">Features</a>
+        <a href="plugins.html">Plugins</a>
+        <a href="screens.html">Screens</a>
+        <a href="download.html">Download</a>
+        <a href="faq.html">FAQ</a>
       </nav>
       <div class="nav-actions">
         <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-menu">
@@ -73,14 +74,15 @@
 
   <div class="mobile-menu" id="mobile-menu" hidden>
     <nav aria-label="Mobile">
-      <a href="#features"><span>Features</span><em>01</em></a>
-      <a href="#screens"><span>Screens</span><em>02</em></a>
-      <a href="#download"><span>Download</span><em>03</em></a>
-      <a href="#faq"><span>FAQ</span><em>04</em></a>
+      <a href="features.html"><span>Features</span><em>01</em></a>
+      <a href="plugins.html"><span>Plugins</span><em>02</em></a>
+      <a href="screens.html"><span>Screens</span><em>03</em></a>
+      <a href="download.html"><span>Download</span><em>04</em></a>
+      <a href="faq.html"><span>FAQ</span><em>05</em></a>
     </nav>
     <div class="mobile-foot">
       <p>Windows 1.2.54 / Android 1.0.5 / iOS 1.0.16</p>
-      <a class="button is-primary" href="#download">Get Redvern</a>
+      <a class="button is-primary" href="download.html">Get Redvern</a>
       <a class="mobile-github" href="https://github.com/Redvern" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
     </div>
   </div>
@@ -95,219 +97,87 @@
         <h1 id="hero-title">A client mod for Flackle.</h1>
         <p class="hero-sub">Plugins, themes and QuickCSS inside Flackle. Native Android and iOS builds. Free and open source, with no trackers and no account automation.</p>
         <div class="hero-actions">
-          <a class="button is-primary" href="#download">Download Redvern</a>
+          <a class="button is-primary" href="download.html">Download Redvern</a>
           <a class="button" href="https://flackle.com/invite/AEEA-IEE" target="_blank" rel="noopener">Join the Flackle Server</a>
           <a class="button" href="https://github.com/Redvern" target="_blank" rel="noopener">View on GitHub</a>
         </div>
         <p class="hero-meta">Windows 1.2.54 · Android 1.0.5 · iOS 1.0.16 · Free and open source</p>
       </div>
-
-      <section class="wrap features-wrap" id="features" tabindex="-1" aria-labelledby="features-title">
-        <h2 class="sr-only" id="features-title">Features</h2>
-        <div class="feature-grid">
-          <article class="feature-card">
-            <span class="feature-icon" aria-hidden="true">🧩</span>
-            <h3>Five plugins</h3>
-            <p>Developer badge, message times, keyword highlight, profile links and chat sniper. Off until you want them.</p>
-          </article>
-          <article class="feature-card">
-            <span class="feature-icon" aria-hidden="true">🎨</span>
-            <h3>Six themes</h3>
-            <p>Redvern, midnight, forest, rose, sand and a rough compact. Or keep Flackle's own look.</p>
-          </article>
-          <article class="feature-card">
-            <span class="feature-icon" aria-hidden="true">🖌️</span>
-            <h3>Live QuickCSS</h3>
-            <p>A CSS box for the last five percent. It saves with your settings and never touches Flackle's files.</p>
-          </article>
-          <article class="feature-card">
-            <span class="feature-icon" aria-hidden="true">☁️</span>
-            <h3>Cloud Sync</h3>
-            <p>One recovery key moves your plugins, themes and CSS to another PC. Settings only, no messages.</p>
-          </article>
-          <article class="feature-card">
-            <span class="feature-icon" aria-hidden="true">👥</span>
-            <h3>Account switcher</h3>
-            <p>Keep more than one Flackle account signed in. Switch from the avatar menu, under copy user id.</p>
-          </article>
-          <article class="feature-card">
-            <span class="feature-icon" aria-hidden="true">📱</span>
-            <h3>Android + iOS</h3>
-            <p>Native builds with the same mods and session. Android 1.0.5, iOS 1.0.16; iOS 17 or newer.</p>
-          </article>
-        </div>
-      </section>
     </section>
 
-    <section class="section screens" id="screens" tabindex="-1" aria-labelledby="screens-title">
+    <section class="home-explore" aria-labelledby="explore-title">
       <div class="wrap">
-        <div class="section-head">
-          <p class="eyebrow">Screens</p>
-          <h2 id="screens-title">A look inside.</h2>
-          <p>Every build carries the same mod. The desktop app, the phones, and the browser.</p>
+        <div class="explore-head">
+          <p class="eyebrow">Explore</p>
+          <h2 id="explore-title">Take a look around.</h2>
+          <p>Redvern is small on purpose. Each part has its own page.</p>
         </div>
 
-        <div class="screens-grid">
-          <figure class="screen-card screen-wide">
-            <div class="screen-bar">
-              <span class="screen-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-              <span class="screen-url">flackle.com/app</span>
-              <span class="screen-tag">redvern 1.2.54</span>
-            </div>
-            <img src="assets/windows.png" alt="The Redvern settings inside Flackle on Windows: version 1.2.54, plugins, QuickCSS and Cloud Sync." width="1280" height="1320" loading="lazy">
-            <figcaption class="screen-caption">
-              <strong>Windows 1.2.54</strong>
-              <span>The Redvern settings inside Flackle: plugins, QuickCSS, Cloud Sync.</span>
-            </figcaption>
-          </figure>
-
-          <figure class="screen-card">
-            <div class="screen-bar">
-              <span class="screen-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-              <span class="screen-url">android</span>
-              <span class="screen-tag">1.0.5</span>
-            </div>
-            <img src="assets/android.png" alt="The Redvern About screen on Android, showing version 1.0.5 and links to Flackle, the source and the Flackle server." width="500" height="1000" loading="lazy">
-            <figcaption class="screen-caption">
-              <strong>Android 1.0.5</strong>
-              <span>About, uploads and back. A small native shell around flackle.com.</span>
-            </figcaption>
-          </figure>
-
-          <figure class="screen-card">
-            <div class="screen-bar">
-              <span class="screen-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-              <span class="screen-url">ios</span>
-              <span class="screen-tag">1.0.16</span>
-            </div>
-            <img src="assets/ios.png" alt="The #general channel in Redvern on iOS, with the Redvern top bar, messages and composer." width="500" height="1000" loading="lazy">
-            <figcaption class="screen-caption">
-              <strong>iOS 1.0.16</strong>
-              <span>The #general channel, on a phone. The same plugins, with the Redvern top bar.</span>
-            </figcaption>
-          </figure>
-
-          <figure class="screen-card">
-            <div class="screen-bar">
-              <span class="screen-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-              <span class="screen-url">profile</span>
-              <span class="screen-tag">preview</span>
-            </div>
-            <img src="assets/ios-profile.png" alt="A Flackle profile card with the Redvern mark and the developer badge next to the name." width="500" height="1000" loading="lazy">
-            <figcaption class="screen-caption">
-              <strong>Profile preview</strong>
-              <span>The developer badge, next to the name. On by default.</span>
-            </figcaption>
-          </figure>
-        </div>
-        <p class="fineprint">Previews from the current builds. The profile card is an illustration; Redvern uses Flackle's own profile card.</p>
-      </div>
-    </section>
-
-    <section class="section download" id="download" tabindex="-1" aria-labelledby="download-title">
-      <div class="wrap">
-        <div class="section-head">
-          <p class="eyebrow">Download</p>
-          <h2 id="download-title">Get Redvern.</h2>
-          <p>Every release is public on GitHub. Windows and iOS are unsigned; Android is debug-signed. Your OS will warn you.</p>
-        </div>
-
-        <div class="download-grid">
-          <a class="download-card is-primary" href="https://github.com/Redvern/app/releases/download/v1.2.54/Redvern-Setup-1.2.54.exe">
-            <span class="download-icon" aria-hidden="true">🪟</span>
-            <span class="download-kicker">Windows</span>
-            <span class="download-version">1.2.54</span>
-            <span class="download-file">Setup.exe</span>
-            <span class="download-note">Unsigned / 30 MB</span>
-            <span class="download-action">Download <span aria-hidden="true">↓</span></span>
+        <div class="explore-grid">
+          <a class="explore-card is-wide" href="features.html">
+            <span class="explore-top">
+              <span class="icon-tile" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>
+              </span>
+              <span class="explore-num">01</span>
+            </span>
+            <h3 class="explore-title">Features</h3>
+            <p class="explore-copy">Five plugins, six themes, QuickCSS, Cloud Sync, accounts and native builds.</p>
+            <span class="explore-stats">
+              <span class="chip">5 plugins</span>
+              <span class="chip">6 themes</span>
+              <span class="chip">4 targets</span>
+            </span>
+            <span class="explore-arrow" aria-hidden="true">→</span>
           </a>
-          <a class="download-card" href="https://github.com/Redvern/android/releases/tag/v1.0.5" target="_blank" rel="noopener">
-            <span class="download-icon" aria-hidden="true">🤖</span>
-            <span class="download-kicker">Android</span>
-            <span class="download-version">1.0.5</span>
-            <span class="download-file">APK</span>
-            <span class="download-note">Debug-signed / sideload</span>
-            <span class="download-action">Release <span aria-hidden="true">→</span></span>
-          </a>
-          <a class="download-card" href="https://github.com/Redvern/ios/releases/tag/v1.0.16" target="_blank" rel="noopener">
-            <span class="download-icon" aria-hidden="true">🍎</span>
-            <span class="download-kicker">iOS</span>
-            <span class="download-version">1.0.16</span>
-            <span class="download-file">IPA</span>
-            <span class="download-note">Unsigned / iOS 17+</span>
-            <span class="download-action">Release <span aria-hidden="true">→</span></span>
-          </a>
-          <a class="download-card" href="https://github.com/Redvern/app/releases/tag/v1.2.54" target="_blank" rel="noopener">
-            <span class="download-icon" aria-hidden="true">🌐</span>
-            <span class="download-kicker">Browser</span>
-            <span class="download-version">1.2.54</span>
-            <span class="download-file">Userscript + extension</span>
-            <span class="download-note">In the Windows release</span>
-            <span class="download-action">Release <span aria-hidden="true">→</span></span>
-          </a>
-        </div>
-        <p class="fineprint">Need an older build? Every release is on <a href="https://github.com/Redvern/app/releases" target="_blank" rel="noopener">GitHub</a>.</p>
-      </div>
-    </section>
 
-    <section class="section faq" id="faq" tabindex="-1" aria-labelledby="faq-title">
-      <div class="wrap">
-        <div class="section-head">
-          <p class="eyebrow">FAQ</p>
-          <h2 id="faq-title">Before you install.</h2>
-          <p>Redvern is a client mod, not an official Flackle app. Here is what that means before you run it.</p>
-        </div>
+          <a class="explore-card" href="plugins.html">
+            <span class="explore-top">
+              <span class="icon-tile" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3v5M15 3v5M7 8h10v4a5 5 0 0 1-10 0V8ZM12 17v4"/></svg>
+              </span>
+              <span class="explore-num">02</span>
+            </span>
+            <h3 class="explore-title">Plugins</h3>
+            <p class="explore-copy">Five small tools, each with its own switch. The developer badge starts on; four start off.</p>
+            <span class="explore-arrow" aria-hidden="true">→</span>
+          </a>
 
-        <div class="faq-panel">
-          <details class="faq-item" name="faq">
-            <summary>
-              <span>Is it safe for my account?</span>
-              <span class="faq-plus" aria-hidden="true"></span>
-            </summary>
-            <div class="faq-a"><p>Redvern does not touch plan limits, bitrate caps or anything that changes what Flackle's servers allow. It never automates your account. Flackle's terms are broad about client mods, though, so no mod is risk-free. If losing the account would be a disaster, do not use one.</p></div>
-          </details>
-          <details class="faq-item" name="faq">
-            <summary>
-              <span>Does it change Flackle?</span>
-              <span class="faq-plus" aria-hidden="true"></span>
-            </summary>
-            <div class="faq-a"><p>No. Redvern attaches to the open Flackle window and never edits Flackle's files. Redvern's own data lives in <code>%LOCALAPPDATA%\Redvern</code> on Windows, and inside the app's sandbox on Android and iOS.</p></div>
-          </details>
-          <details class="faq-item" name="faq">
-            <summary>
-              <span>What happens to my settings?</span>
-              <span class="faq-plus" aria-hidden="true"></span>
-            </summary>
-            <div class="faq-a"><p>Installing a newer build keeps your plugins, themes, QuickCSS and signed-in accounts. Cloud Sync can copy the settings to another PC; it does not send messages or account data.</p></div>
-          </details>
-          <details class="faq-item" name="faq">
-            <summary>
-              <span>How do updates work?</span>
-              <span class="faq-plus" aria-hidden="true"></span>
-            </summary>
-            <div class="faq-a"><p>Redvern checks the GitHub release in the background. When a new setup is ready, it installs as soon as Flackle closes, or the next time Redvern starts with Flackle closed. Your next launch uses the new build.</p></div>
-          </details>
-          <details class="faq-item" name="faq">
-            <summary>
-              <span>Why will Windows or my phone warn me?</span>
-              <span class="faq-plus" aria-hidden="true"></span>
-            </summary>
-            <div class="faq-a"><p>The Windows and iOS builds are unsigned. The Android APK is debug-signed. SmartScreen and your phone will ask you to allow an app from outside their stores. The source and every release are public, so you can check what you run. On iOS, sideload with AltStore, Sideloadly or Xcode.</p></div>
-          </details>
-          <details class="faq-item" name="faq">
-            <summary>
-              <span>Can I use it in a browser?</span>
-              <span class="faq-plus" aria-hidden="true"></span>
-            </summary>
-            <div class="faq-a"><p>Yes. The userscript and the browser extension run the same mod on flackle.com. Both are in the Windows release.</p></div>
-          </details>
-          <details class="faq-item" name="faq">
-            <summary>
-              <span>What does it cost?</span>
-              <span class="faq-plus" aria-hidden="true"></span>
-            </summary>
-            <div class="faq-a"><p>Nothing. Redvern is free software under GPL-3.0-or-later. No ads, no paid tier, no analytics.</p></div>
-          </details>
+          <a class="explore-card" href="screens.html">
+            <span class="explore-top">
+              <span class="icon-tile" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
+              </span>
+              <span class="explore-num">03</span>
+            </span>
+            <h3 class="explore-title">Screens</h3>
+            <p class="explore-copy">The desktop app, the phones and the browser. See the mod in place.</p>
+            <span class="explore-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a class="explore-card" href="download.html">
+            <span class="explore-top">
+              <span class="icon-tile" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+              </span>
+              <span class="explore-num">04</span>
+            </span>
+            <h3 class="explore-title">Download</h3>
+            <p class="explore-copy">Windows, Android, iOS and the browser. Every release is public.</p>
+            <span class="explore-arrow" aria-hidden="true">→</span>
+          </a>
+
+          <a class="explore-card" href="faq.html">
+            <span class="explore-top">
+              <span class="icon-tile" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.6 9a2.5 2.5 0 1 1 4 2c-.9.6-1.6 1-1.6 2.2"/><path d="M12 17h.01"/></svg>
+              </span>
+              <span class="explore-num">05</span>
+            </span>
+            <h3 class="explore-title">FAQ</h3>
+            <p class="explore-copy">Account safety, settings, updates and the warnings you will see.</p>
+            <span class="explore-arrow" aria-hidden="true">→</span>
+          </a>
         </div>
       </div>
     </section>

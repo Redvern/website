@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Plugins — Redvern</title>
+  <meta name="description" content="The five Redvern plugins: developer badge, message times, keyword highlight, profile links and chat sniper.">
+  <meta name="theme-color" content="#fbf1d6">
+  <meta name="color-scheme" content="light">
+  <link rel="canonical" href="https://redvern.github.io/website/plugins.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Redvern">
+  <meta property="og:title" content="Plugins — Redvern">
+  <meta property="og:description" content="Five small tools for Flackle, each with its own switch. The developer badge starts on.">
+  <meta property="og:url" content="https://redvern.github.io/website/plugins.html">
+  <meta property="og:image" content="https://redvern.github.io/website/assets/banner.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="520">
+  <meta property="og:image:alt" content="Redvern, a client mod for Flackle">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Plugins — Redvern">
+  <meta name="twitter:description" content="Developer badge, message times, keyword highlight, profile links and chat sniper.">
+  <meta name="twitter:image" content="https://redvern.github.io/website/assets/banner.png">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/app-icon.png">
+  <link rel="preload" href="assets/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <noscript>
+    <style>
+      @media (max-width: 760px) {
+        .nav-shell { flex-wrap: wrap; height: auto; min-height: var(--nav-h); padding-top: 10px; row-gap: 0; }
+        .nav-links { display: flex; flex-wrap: wrap; width: 100%; gap: 0 14px; margin-left: 0; padding-bottom: 8px; font-size: 10.5px; }
+        .menu-button, .nav-actions { display: none; }
+      }
+    </style>
+  </noscript>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <div class="wrap nav-shell">
+      <a class="brand" href="index.html" aria-label="Redvern, home">
+        <img src="assets/mark.svg" alt="" width="1024" height="1024">
+        <span>redvern</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="features.html">Features</a>
+        <a href="plugins.html" aria-current="page">Plugins</a>
+        <a href="screens.html">Screens</a>
+        <a href="download.html">Download</a>
+        <a href="faq.html">FAQ</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-menu">
+          <span class="sr-only">open menu</span>
+          <span class="menu-icon" aria-hidden="true"><span></span><span></span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobile-menu" hidden>
+    <nav aria-label="Mobile">
+      <a href="features.html"><span>Features</span><em>01</em></a>
+      <a href="plugins.html" aria-current="page"><span>Plugins</span><em>02</em></a>
+      <a href="screens.html"><span>Screens</span><em>03</em></a>
+      <a href="download.html"><span>Download</span><em>04</em></a>
+      <a href="faq.html"><span>FAQ</span><em>05</em></a>
+    </nav>
+    <div class="mobile-foot">
+      <p>Windows 1.2.54 / Android 1.0.5 / iOS 1.0.16</p>
+      <a class="button is-primary" href="download.html">Get Redvern</a>
+      <a class="mobile-github" href="https://github.com/Redvern" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
+    </div>
+  </div>
+
+  <main id="main" tabindex="-1">
+    <header class="page-head" aria-labelledby="page-title">
+      <div class="wrap">
+        <p class="eyebrow">Plugins</p>
+        <h1 id="page-title">Five small tools.</h1>
+        <p class="page-sub">The plugins in Redvern. Each one has its own switch. The developer badge starts on; the rest start off.</p>
+      </div>
+    </header>
+
+    <section class="page-section" aria-labelledby="plugin-list-title">
+      <div class="wrap">
+        <h2 class="sr-only" id="plugin-list-title">All plugins</h2>
+
+        <div class="plugin-grid">
+          <article class="plugin-card">
+            <div class="plugin-top">
+              <span class="icon-tile" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="5"/><path d="m8.5 13.5-1 7 4.5-2.5 4.5 2.5-1-7"/></svg>
+              </span>
+              <span class="plugin-number">01</span>
+            </div>
+            <h3>Developer badge</h3>
+            <p>Shows the Redvern developer badge next to the Redvern developers' names.</p>
+            <p class="plugin-state">On by default</p>
+          </article>
+
+          <article class="plugin-card">
+            <div class="plugin-top">
+              <span class="icon-tile" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/></svg>
+              </span>
+              <span class="plugin-number">02</span>
+            </div>
+            <h3>Message times</h3>
+            <p>Hover a message to see when it was sent, and how long ago that was.</p>
+            <p class="plugin-state">Off by default</p>
+          </article>
+
+          <article class="plugin-card">
+            <div class="plugin-top">
+              <span class="icon-tile" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="m14.5 4.5 5 5-9.5 9.5H5v-5l9.5-9.5Z"/><path d="m12 7 5 5"/></svg>
+              </span>
+              <span class="plugin-number">03</span>
+            </div>
+            <h3>Keyword highlight</h3>
+            <p>Puts a coloured bar on messages that use your words.</p>
+            <p class="plugin-state">Off by default</p>
+          </article>
+
+          <article class="plugin-card">
+            <div class="plugin-top">
+              <span class="icon-tile" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7 0l2-2a5 5 0 0 0-7-7l-1 1"/><path d="M14 11a5 5 0 0 0-7 0l-2 2a5 5 0 0 0 7 7l1-1"/></svg>
+              </span>
+              <span class="plugin-number">04</span>
+            </div>
+            <h3>Profile links</h3>
+            <p>Right-click a user to copy their ID or open their profile in your browser.</p>
+            <p class="plugin-state">Off by default</p>
+          </article>
+
+          <article class="plugin-card">
+            <div class="plugin-top">
+              <span class="icon-tile" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="7"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/><circle cx="12" cy="12" r="2" fill="currentColor" stroke="none"/></svg>
+              </span>
+              <span class="plugin-number">05</span>
+            </div>
+            <h3>Chat sniper</h3>
+            <p>Keeps deleted messages in the chat, in red, so you can still read them.</p>
+            <p class="plugin-state">Off by default</p>
+          </article>
+        </div>
+
+        <p class="fineprint">The same five plugins are in every build. Settings live next to QuickCSS and Cloud Sync inside Flackle.</p>
+
+        <div class="cta-panel">
+          <div>
+            <p class="eyebrow">Find them</p>
+            <h2>Inside the settings.</h2>
+            <p>Open the Redvern settings in Flackle. Plugins sit next to QuickCSS and Cloud Sync, each with its own switch.</p>
+          </div>
+          <div class="cta-actions">
+            <a class="button is-primary" href="screens.html">See the settings</a>
+            <a class="button" href="features.html">All features</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <p class="footer-fine">© <span data-year>2026</span> Redvern — <a href="https://github.com/Redvern/app" target="_blank" rel="noopener">source code</a>. Flackle is a trademark of Folkward LLC. Redvern is not affiliated with or endorsed by Flackle.</p>
+      <div class="footer-icons">
+        <a class="footer-icon" href="https://github.com/Redvern" target="_blank" rel="noopener" aria-label="Redvern on GitHub">
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+        </a>
+        <a class="footer-icon" href="https://flackle.com/invite/AEEA-IEE" target="_blank" rel="noopener" aria-label="Join the Flackle server">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 3h16a2 2 0 012 2v9a2 2 0 01-2 2H8l-5 4V5a2 2 0 012-2zm2 4v2h12V7H6zm0 4v2h8v-2H6z"/></svg>
+        </a>
+        <a class="footer-icon" href="https://github.com/Redvern/app/issues" target="_blank" rel="noopener" aria-label="Report a bug">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a4 4 0 00-4 4v1H6a1 1 0 000 2h2v2H5a1 1 0 000 2h3v2H6a1 1 0 000 2h2a4 4 0 008 0h2a1 1 0 000-2h-2v-2h3a1 1 0 000-2h-3V9h2a1 1 0 000-2h-2V6a4 4 0 00-4-4zm-2 5V6a2 2 0 114 0v1h-4z"/></svg>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
