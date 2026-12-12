@@ -29,13 +29,20 @@
     setMenu(toggle.getAttribute("aria-expanded") !== "true");
   });
 
+  const focusables = () =>
+    [toggle, ...menu.querySelectorAll("a, button")].filter((item) => item && !item.hasAttribute("disabled"));
+
   menu?.querySelectorAll("a").forEach((link) => {
-    link.addEventListener("click", () => setMenu(false));
+    link.addEventListener("click", () => {
+      setMenu(false);
+      const target = document.querySelector(link.getAttribute("href"));
+      if (target) target.focus({ preventScroll: true });
+    });
   });
 
-  menu?.addEventListener("keydown", (event) => {
-    if (event.key !== "Tab") return;
-    const items = [...menu.querySelectorAll("a, button")].filter((item) => !item.hasAttribute("disabled"));
+  document.addEventListener("keydown", (event) => {
+    if (event.key !== "Tab" || toggle?.getAttribute("aria-expanded") !== "true") return;
+    const items = focusables();
     if (!items.length) return;
     const first = items[0];
     const last = items[items.length - 1];

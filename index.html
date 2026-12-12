@@ -28,6 +28,15 @@
   <link rel="preload" href="assets/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
+  <noscript>
+    <style>
+      @media (max-width: 760px) {
+        .nav-links { display: flex; gap: 12px; }
+        .nav-links a { font-size: 10px; }
+        .nav-version, .nav-github, .menu-button { display: none; }
+      }
+    </style>
+  </noscript>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -80,8 +89,8 @@
     </div>
   </div>
 
-  <main id="main">
-    <section class="hero" id="top" aria-labelledby="hero-title">
+  <main id="main" tabindex="-1">
+    <section class="hero" id="top" tabindex="-1" aria-labelledby="hero-title">
       <div class="wrap hero-grid">
         <div class="hero-copy">
           <p class="kicker"><span class="kicker-dot"></span> redvern 1.2.54 / flackle 0.3.12</p>
@@ -127,13 +136,13 @@
       <div class="wrap hero-spec" role="group" aria-label="At a glance">
         <span>5 plugins</span>
         <span>3 builds</span>
-        <span>1 theme</span>
+        <span>6 themes</span>
         <span>0 trackers</span>
         <span>gpl-3.0</span>
       </div>
     </section>
 
-    <section class="section what" id="what" aria-labelledby="what-title">
+    <section class="section what" id="what" tabindex="-1" aria-labelledby="what-title">
       <div class="wrap section-grid">
         <aside class="section-aside">
           <p class="label">01 / what's in it</p>
@@ -155,9 +164,9 @@
             <span class="spec-index">02</span>
             <div class="spec-body">
               <h3>themes</h3>
-              <p>The Redvern theme puts a red edge on the active channel, header and composer. Or keep Flackle's own dark look. The compact theme is still rough.</p>
+              <p>The Redvern theme puts a red edge on the active channel, header and composer. The rest are midnight, forest, rose and sand, plus a compact theme that is still rough. Or keep Flackle's own dark look.</p>
             </div>
-            <span class="spec-tag">optional</span>
+            <span class="spec-tag">6 looks</span>
           </article>
           <article class="spec">
             <span class="spec-index">03</span>
@@ -195,7 +204,7 @@
       </div>
     </section>
 
-    <section class="section screens" id="screens" aria-labelledby="screens-title">
+    <section class="section screens" id="screens" tabindex="-1" aria-labelledby="screens-title">
       <div class="wrap">
         <div class="screens-head">
           <div>
@@ -226,7 +235,7 @@
       </div>
     </section>
 
-    <section class="section faq" id="faq" aria-labelledby="faq-title">
+    <section class="section faq" id="faq" tabindex="-1" aria-labelledby="faq-title">
       <div class="wrap faq-grid">
         <aside class="faq-aside">
           <p class="label">03 / the fine print</p>
@@ -302,7 +311,7 @@
       </div>
     </section>
 
-    <section class="section download" id="download" aria-labelledby="download-title">
+    <section class="section download" id="download" tabindex="-1" aria-labelledby="download-title">
       <div class="wrap">
         <div class="download-head">
           <div>
@@ -346,7 +355,7 @@
       </div>
     </section>
 
-    <section class="section community" id="community" aria-labelledby="community-title">
+    <section class="section community" id="community" tabindex="-1" aria-labelledby="community-title">
       <div class="wrap community-grid">
         <p class="label">05 / community</p>
         <div>

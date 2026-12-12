@@ -24,9 +24,7 @@
 
 :root {
   --ink: #0c0c0b;
-  --ink-2: #111110;
   --paper: #f2eee5;
-  --paper-2: #eae5da;
   --paper-ink: #141311;
   --red: #e8453a;
   --red-text: #ff6a5d;
@@ -531,7 +529,7 @@ p {
 
 .dl-primary .dl-version,
 .dl-primary .dl-file {
-  color: rgba(12, 12, 11, .68);
+  color: rgba(12, 12, 11, .88);
 }
 
 .dl-primary:hover {
@@ -732,12 +730,12 @@ h2 {
   color: var(--muted);
 }
 
-.spec-detail {
+.spec .spec-detail {
   padding-top: 4px;
   font-family: var(--mono);
-  font-size: 9.5px !important;
-  line-height: 1.6 !important;
-  color: #77716a !important;
+  font-size: 9.5px;
+  line-height: 1.6;
+  color: var(--muted);
 }
 
 .spec-tag {
@@ -927,7 +925,7 @@ h2 {
   padding-top: 5px;
   font-family: var(--mono);
   font-size: 9px;
-  color: #9b9489;
+  color: var(--muted-paper);
 }
 
 .faq-q {
@@ -941,7 +939,7 @@ h2 {
   font-size: 8px;
   letter-spacing: .1em;
   text-transform: uppercase;
-  color: #8d867a;
+  color: var(--muted-paper);
 }
 
 .faq-q > span:last-child {
@@ -1081,7 +1079,7 @@ h2 {
 .download-row.is-primary .dr-file,
 .download-row.is-primary .dr-note,
 .download-row.is-primary .dr-action {
-  color: rgba(12, 12, 11, .7);
+  color: rgba(12, 12, 11, .88);
 }
 
 .download-row.is-primary .dr-action {
@@ -1163,7 +1161,7 @@ h2 {
   margin-top: 12px;
   font-size: 9px;
   line-height: 1.5;
-  color: #6f6961;
+  color: var(--muted);
 }
 
 .footer-col {
@@ -1189,7 +1187,7 @@ h2 {
 .footer-col a span {
   font-family: var(--mono);
   font-size: 9px;
-  color: #625d55;
+  color: var(--muted);
 }
 
 .footer-col a:hover {
@@ -1205,7 +1203,7 @@ h2 {
   margin-top: 44px;
   font-family: var(--mono);
   font-size: 9px;
-  color: #6f6961;
+  color: var(--muted);
   border-top: 1px solid var(--line);
 }
 
