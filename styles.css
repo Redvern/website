@@ -1117,6 +1117,21 @@ svg {
   transform: translateY(-2px);
 }
 
+.download-card[aria-disabled="true"] {
+  cursor: default;
+}
+
+.download-card[aria-disabled="true"]:hover {
+  background: var(--card-dark);
+  border-color: var(--on-dark-line);
+  transform: none;
+}
+
+.download-card.is-primary[aria-disabled="true"]:hover {
+  background: var(--card-dark-accent);
+  border-color: var(--card-dark-border);
+}
+
 .download-card .icon-tile {
   margin-bottom: 10px;
 }

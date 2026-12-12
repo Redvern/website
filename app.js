@@ -62,6 +62,194 @@
     }
   });
 
+  const releaseCards = [...document.querySelectorAll("[data-release-card]")];
+  if (releaseCards.length || document.querySelector("[data-release-version]")) {
+    const releaseCacheKey = "redvern.latest-releases.v1";
+    const cacheLifetime = 15 * 60 * 1000;
+    const repositories = {
+      windows: "app",
+      android: "android",
+      ios: "ios",
+    };
+
+    const formatSize = (bytes) => {
+      if (!Number.isFinite(bytes) || bytes < 0) return "";
+      if (bytes < 1024 * 1024) return `${Math.max(1, Math.round(bytes / 1024))} KB`;
+      return `${(bytes / (1024 * 1024)).toFixed(1)} MB`;
+    };
+
+    const getCachedReleases = () => {
+      try {
+        const cached = JSON.parse(localStorage.getItem(releaseCacheKey) || "null");
+        return cached && typeof cached === "object" ? cached : null;
+      } catch {
+        return null;
+      }
+    };
+
+    const setText = (selector, platform, value) => {
+      document.querySelectorAll(`[${selector}="${platform}"]`).forEach((element) => {
+        element.textContent = value;
+      });
+    };
+
+    const renderUnavailable = (platform, message = "No downloadable release is available right now.") => {
+      setText("data-release-version", platform, "Unavailable");
+      setText("data-release-note", platform, message);
+      setText("data-release-action", platform, "Unavailable");
+      const card = document.querySelector(`[data-release-card="${platform}"]`);
+      card?.removeAttribute("href");
+      card?.setAttribute("aria-disabled", "true");
+      card?.setAttribute("tabindex", "-1");
+    };
+
+    const renderRelease = (platform, release, failureMessage) => {
+      const card = document.querySelector(`[data-release-card="${platform}"]`);
+      const allowedRepo = platform === "browser" ? "app" : repositories[platform];
+      const url = platform === "browser" ? release?.releaseUrl : release?.url;
+      const validUrl = typeof url === "string" &&
+        (platform === "browser"
+          ? /^https:\/\/github\.com\/Redvern\/app\/releases\/tag\//i.test(url)
+          : new RegExp(`^https://github\\.com/Redvern/${allowedRepo}/releases/download/`, "i").test(url));
+      if (!release || typeof release.version !== "string" || !validUrl) {
+        renderUnavailable(platform, failureMessage);
+        return;
+      }
+
+      setText("data-release-version", platform, release.version);
+      setText("data-release-note", platform, platform === "browser"
+        ? "Userscript + extension are in the Windows release"
+        : release.note);
+      setText("data-release-action", platform, platform === "browser" ? "Release" : release.action);
+      if (platform !== "browser") {
+        setText("data-release-file", platform, release.file);
+      }
+      if (!card) return;
+      card.href = url;
+      card.setAttribute("aria-disabled", "false");
+      card.removeAttribute("tabindex");
+      if (release.external) {
+        card.target = "_blank";
+        card.rel = "noopener";
+      } else {
+        card.removeAttribute("target");
+        card.removeAttribute("rel");
+      }
+    };
+
+    const renderReleases = (releases, errors = {}) => {
+      for (const platform of [...Object.keys(repositories), "browser"]) {
+        const release = platform === "browser" ? releases.windows : releases[platform];
+        renderRelease(platform, release, errors[platform]);
+      }
+    };
+
+    const selectAsset = (assets, platform, version) => {
+      const usable = assets.filter((asset) =>
+        asset && typeof asset.name === "string" &&
+        typeof asset.browser_download_url === "string" &&
+        /^https:\/\/github\.com\/Redvern\/(app|android|ios)\/releases\/download\//i.test(asset.browser_download_url)
+      );
+      if (platform === "windows") {
+        const installers = usable.filter((asset) =>
+          /^Redvern-Setup-[\w.-]+\.exe$/i.test(asset.name) &&
+          !/(portable|debug|test|symbols?)/i.test(asset.name)
+        );
+        const expectedName = `Redvern-Setup-${version}.exe`.toLowerCase();
+        const matchingVersion = installers.find((asset) => asset.name.toLowerCase() === expectedName);
+        if (matchingVersion) return matchingVersion;
+        return installers.length === 1 ? installers[0] : null;
+      }
+      const packages = usable.filter((asset) => {
+        const extension = platform === "android" ? ".apk" : ".ipa";
+        return asset.name.toLowerCase().endsWith(extension) &&
+          !/(debug|test|dev|symbols?|source)/i.test(asset.name);
+      });
+      if (platform === "android") {
+        const named = packages.find((asset) => /^Redvern\.apk$/i.test(asset.name));
+        return named || (packages.length === 1 ? packages[0] : null);
+      }
+      const named = packages.find((asset) => /^Redvern-unsigned\.ipa$/i.test(asset.name));
+      return named || (packages.length === 1 ? packages[0] : null);
+    };
+
+    const fetchRelease = async (platform, repo) => {
+      const response = await fetch(`https://api.github.com/repos/Redvern/${repo}/releases/latest`, {
+        headers: { Accept: "application/vnd.github+json" },
+        signal: AbortSignal.timeout(8000),
+      });
+      if (!response.ok) throw new Error(`GitHub returned ${response.status}`);
+      const release = await response.json();
+      if (!release || release.draft || release.prerelease || typeof release.tag_name !== "string" ||
+          !Array.isArray(release.assets) || typeof release.html_url !== "string") {
+        throw new Error("Invalid release response");
+      }
+      const version = release.tag_name.replace(/^v/i, "");
+      if (!version) throw new Error("Release tag has no version");
+      const asset = selectAsset(release.assets, platform, version);
+      if (!asset) throw new Error("No supported release asset");
+      const notes = {
+        windows: "Unsigned",
+        android: "Debug-signed / sideload",
+        ios: "Unsigned IPA / iOS 17+ / sideload",
+      };
+      return {
+        version,
+        file: asset.name,
+        note: [notes[platform], formatSize(asset.size)].filter(Boolean).join(" / "),
+        action: platform === "ios" ? "Download IPA" : "Download",
+        url: asset.browser_download_url,
+        releaseUrl: release.html_url,
+        name: typeof release.name === "string" ? release.name : "",
+        publishedAt: typeof release.published_at === "string" ? release.published_at : "",
+      };
+    };
+
+    const cached = getCachedReleases();
+    const cacheAge = cached && Number.isFinite(cached.savedAt) ? Date.now() - cached.savedAt : -1;
+    const cacheIsFresh = cacheAge >= 0 && cacheAge < cacheLifetime;
+    if (cached?.releases) renderReleases(cached.releases);
+
+    if (!cacheIsFresh) {
+      Promise.allSettled(Object.entries(repositories).map(async ([platform, repo]) => [
+        platform,
+        await fetchRelease(platform, repo),
+      ])).then((results) => {
+        const releases = {};
+        const errors = {};
+        for (let index = 0; index < results.length; index += 1) {
+          const result = results[index];
+          const platform = Object.keys(repositories)[index];
+          if (result.status === "fulfilled") {
+            const [key, release] = result.value;
+            releases[key] = release;
+          } else if (cached?.releases?.[platform]) {
+            releases[platform] = cached.releases[platform];
+          } else {
+            const error = result.reason;
+            errors[platform] = error?.message?.includes("returned 404")
+              ? "No published release is available yet."
+              : error?.message?.includes("returned 403")
+                ? "GitHub is limiting requests. Try again soon."
+                : error?.message?.includes("No supported release asset")
+                  ? "This release has no supported download."
+                  : "Release information is unavailable. Try again soon.";
+          }
+        }
+        renderReleases(releases, errors);
+        try {
+          if (Object.keys(releases).length) {
+            localStorage.setItem(releaseCacheKey, JSON.stringify({ savedAt: Date.now(), releases }));
+          }
+        } catch {
+          // Storage can be disabled or full; live release links still work.
+        }
+      });
+    } else {
+      renderReleases(cached.releases);
+    }
+  }
+
   const pluginFilter = document.querySelector("[data-plugin-controls]");
   const pluginGrid = document.getElementById("plugin-grid");
 
