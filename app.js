@@ -62,6 +62,58 @@
     }
   });
 
+  const pluginFilter = document.querySelector("[data-plugin-controls]");
+  const pluginGrid = document.getElementById("plugin-grid");
+
+  if (pluginFilter && pluginGrid) {
+    const pluginSearch = pluginFilter.querySelector("#plugin-search");
+    const stateInputs = [...pluginFilter.querySelectorAll('input[name="plugin-state"]')];
+    const pluginCount = pluginFilter.querySelector("[data-plugin-count]");
+    const pluginEmpty = pluginGrid.querySelector("[data-plugin-empty]");
+    const clearButtons = document.querySelectorAll("[data-plugin-clear]");
+    const pluginCards = [...pluginGrid.querySelectorAll("[data-plugin-card]")];
+    const total = pluginCards.length;
+
+    pluginFilter.hidden = false;
+
+    const applyPluginFilter = () => {
+      const query = pluginSearch.value.trim().toLowerCase();
+      const state = stateInputs.find((input) => input.checked)?.value ?? "all";
+      let shown = 0;
+
+      for (const card of pluginCards) {
+        const text = (card.textContent ?? "").toLowerCase();
+        const matchesText = !query || text.includes(query);
+        const matchesState = state === "all" || card.dataset.status === state;
+        const visible = matchesText && matchesState;
+        card.hidden = !visible;
+        if (visible) shown += 1;
+      }
+
+      const active = Boolean(query) || state !== "all";
+      pluginCount.textContent = active ? `${shown} of ${total} plugins` : `${total} plugins`;
+      pluginEmpty.hidden = shown !== 0;
+      clearButtons.forEach((button) => {
+        button.hidden = !active;
+      });
+    };
+
+    pluginSearch.addEventListener("input", applyPluginFilter);
+    stateInputs.forEach((input) => input.addEventListener("change", applyPluginFilter));
+    clearButtons.forEach((button) => {
+      button.addEventListener("click", () => {
+        pluginSearch.value = "";
+        stateInputs.forEach((input) => {
+          input.checked = input.value === "all";
+        });
+        applyPluginFilter();
+        pluginSearch.focus();
+      });
+    });
+
+    applyPluginFilter();
+  }
+
   document.querySelectorAll("[data-year]").forEach((element) => {
     element.textContent = String(new Date().getFullYear());
   });
