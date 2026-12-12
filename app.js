@@ -4,13 +4,6 @@
   const toggle = document.querySelector(".menu-button");
   const toggleLabel = toggle?.querySelector(".sr-only");
 
-  const onScroll = () => {
-    header?.classList.toggle("is-scrolled", window.scrollY > 8);
-  };
-
-  onScroll();
-  window.addEventListener("scroll", onScroll, { passive: true });
-
   const setMenu = (open, restoreFocus = false) => {
     if (!menu || !toggle || !toggleLabel) return;
     menu.hidden = !open;
