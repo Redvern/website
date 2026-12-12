@@ -680,13 +680,6 @@ svg {
   color: var(--muted);
 }
 
-.explore-stats {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 16px;
-}
-
 .explore-arrow {
   margin-top: auto;
   padding-top: 22px;
