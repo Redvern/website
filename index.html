@@ -26,7 +26,6 @@
   <link rel="apple-touch-icon" href="assets/app-icon.png">
   <link rel="preload" href="assets/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
-  <script>document.documentElement.classList.add("js");</script>
   <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -104,7 +103,7 @@
           </p>
         </div>
 
-        <div class="hero-visual" aria-label="Redvern running inside Flackle on Windows, with the iOS app beside it">
+        <div class="hero-visual" role="group" aria-label="Redvern running inside Flackle on Windows, with the iOS app beside it">
           <div class="hero-glow" aria-hidden="true"></div>
           <div class="hero-rings" aria-hidden="true"></div>
           <img class="hero-bird" src="assets/mark.svg" alt="" aria-hidden="true" width="1024" height="1024">
@@ -263,7 +262,7 @@
               <span class="faq-summary"><span class="faq-category">Sideloading</span><span class="faq-question">Why will Windows or my phone warn me?</span></span>
               <span class="faq-plus" aria-hidden="true"></span>
             </summary>
-            <div class="faq-answer"><p>All three builds are unsigned. Windows SmartScreen, Android and iOS will ask you to allow an app from outside their stores. The source and every release are public, so you can check what you run. On iOS, sideload with AltStore, Sideloadly or Xcode.</p></div>
+            <div class="faq-answer"><p>The Windows and iOS builds are unsigned. The Android APK is debug-signed. SmartScreen and your phone will ask you to allow an app from outside their stores. The source and every release are public, so you can check what you run. On iOS, sideload with AltStore, Sideloadly or Xcode.</p></div>
           </details>
           <details class="faq-item" name="faq">
             <summary>

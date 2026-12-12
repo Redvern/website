@@ -1,4 +1,6 @@
 (() => {
+  document.documentElement.classList.add("js");
+
   const header = document.querySelector("[data-header]");
   const menu = document.getElementById("mobile-menu");
   const toggle = document.querySelector(".menu-button");
@@ -32,6 +34,21 @@
 
   menu?.querySelectorAll("a").forEach((link) => {
     link.addEventListener("click", () => setMenu(false));
+  });
+
+  menu?.addEventListener("keydown", (event) => {
+    if (event.key !== "Tab") return;
+    const items = [...menu.querySelectorAll("a, button")].filter((item) => !item.hasAttribute("disabled"));
+    if (!items.length) return;
+    const first = items[0];
+    const last = items[items.length - 1];
+    if (event.shiftKey && document.activeElement === first) {
+      event.preventDefault();
+      last.focus();
+    } else if (!event.shiftKey && document.activeElement === last) {
+      event.preventDefault();
+      first.focus();
+    }
   });
 
   window.addEventListener("keydown", (event) => {
