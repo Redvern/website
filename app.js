@@ -64,7 +64,7 @@
 
   const releaseCards = [...document.querySelectorAll("[data-release-card]")];
   if (releaseCards.length || document.querySelector("[data-release-version]")) {
-    const releaseCacheKey = "redvern.latest-releases.v2";
+    const releaseCacheKey = "redvern.latest-releases.v3";
     const cacheLifetime = 15 * 60 * 1000;
     const repositories = {
       windows: "app",
@@ -195,10 +195,18 @@
       if (!version) throw new Error("Release tag has no version");
       const asset = selectAsset(release.assets, platform, version);
       if (!asset) throw new Error("No supported release asset");
-      const bullet = String(release.body ?? "")
-        .split(/\r?\n/)
-        .map((line) => line.trim())
-        .find((line) => /^[-*+]\s+/.test(line));
+      const cleanText = (line) => line
+        .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
+        .replace(/[*_`]/g, "")
+        .replace(/\s+/g, " ")
+        .trim();
+      const lines = String(release.body ?? "").split(/\r?\n/).map((line) => line.trim());
+      const intro = lines.find((line) => line &&
+        !/^#/.test(line) &&
+        !/^[-*+]\s+/.test(line) &&
+        !/^\*\*[^*]+\*\*$/.test(line));
+      const bullet = lines.find((line) => /^[-*+]\s+/.test(line));
+      const change = cleanText(intro || bullet || "").slice(0, 160);
       const assetLink = (pattern) => release.assets.find((candidate) =>
         candidate && typeof candidate.name === "string" && pattern.test(candidate.name) &&
         typeof candidate.browser_download_url === "string" &&
@@ -217,7 +225,7 @@
         releaseUrl: release.html_url,
         name: typeof release.name === "string" ? release.name : "",
         publishedAt: typeof release.published_at === "string" ? release.published_at : "",
-        change: bullet ? bullet.replace(/^[-*+]\s+/, "") : "",
+        change,
         browser: platform === "windows" ? {
           userscript: assetLink(/^Redvern\.user\.js$/i),
           extension: assetLink(/^Redvern\.extension\.zip$/i),
