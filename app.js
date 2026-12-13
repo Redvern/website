@@ -64,7 +64,7 @@
 
   const releaseCards = [...document.querySelectorAll("[data-release-card]")];
   if (releaseCards.length || document.querySelector("[data-release-version]")) {
-    const releaseCacheKey = "redvern.latest-releases.v3";
+    const releaseCacheKey = "redvern.latest-releases.v4";
     const cacheLifetime = 15 * 60 * 1000;
     const repositories = {
       windows: "app",
