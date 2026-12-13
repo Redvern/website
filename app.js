@@ -129,7 +129,7 @@
         return;
       }
       setText("data-release-file", platform, release.file);
-      if (release.change) setText("data-release-change", platform, release.change);
+      if (platform === "windows" && release.change) setText("data-release-change", platform, release.change);
       const date = formatDate(release.publishedAt);
       if (date) setText("data-release-date", platform, date);
       if (!card) return;
