@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://redvern.bond/sitemap.xml

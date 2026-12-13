@@ -64,7 +64,7 @@
 
   const releaseCards = [...document.querySelectorAll("[data-release-card]")];
   if (releaseCards.length || document.querySelector("[data-release-version]")) {
-    const releaseCacheKey = "redvern.latest-releases.v1";
+    const releaseCacheKey = "redvern.latest-releases.v4";
     const cacheLifetime = 15 * 60 * 1000;
     const repositories = {
       windows: "app",
@@ -76,6 +76,12 @@
       if (!Number.isFinite(bytes) || bytes < 0) return "";
       if (bytes < 1024 * 1024) return `${Math.max(1, Math.round(bytes / 1024))} KB`;
       return `${(bytes / (1024 * 1024)).toFixed(1)} MB`;
+    };
+
+    const formatDate = (value) => {
+      const date = new Date(value);
+      if (Number.isNaN(date.getTime())) return "";
+      return date.toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
     };
 
     const getCachedReleases = () => {
@@ -93,17 +99,10 @@
       });
     };
 
-    const renderUnavailable = (platform, message = "No downloadable release is available right now.") => {
-      setText("data-release-version", platform, "Unavailable");
-      setText("data-release-note", platform, message);
-      setText("data-release-action", platform, "Unavailable");
-      const card = document.querySelector(`[data-release-card="${platform}"]`);
-      card?.removeAttribute("href");
-      card?.setAttribute("aria-disabled", "true");
-      card?.setAttribute("tabindex", "-1");
-    };
-
-    const renderRelease = (platform, release, failureMessage) => {
+    // Every page ships the last known release values in its markup. A failed
+    // check leaves them alone: a GitHub rate limit must not blank the page or
+    // turn a working download into a dead card.
+    const renderRelease = (platform, release) => {
       const card = document.querySelector(`[data-release-card="${platform}"]`);
       const allowedRepo = platform === "browser" ? "app" : repositories[platform];
       const url = platform === "browser" ? release?.releaseUrl : release?.url;
@@ -111,19 +110,28 @@
         (platform === "browser"
           ? /^https:\/\/github\.com\/Redvern\/app\/releases\/tag\//i.test(url)
           : new RegExp(`^https://github\\.com/Redvern/${allowedRepo}/releases/download/`, "i").test(url));
-      if (!release || typeof release.version !== "string" || !validUrl) {
-        renderUnavailable(platform, failureMessage);
-        return;
-      }
+      if (!release || typeof release.version !== "string" || !validUrl) return;
 
       setText("data-release-version", platform, release.version);
       setText("data-release-note", platform, platform === "browser"
         ? "Userscript + extension are in the Windows release"
         : release.note);
       setText("data-release-action", platform, platform === "browser" ? "Release" : release.action);
-      if (platform !== "browser") {
-        setText("data-release-file", platform, release.file);
+      if (platform === "browser") {
+        for (const [key, asset] of Object.entries(release.browser ?? {})) {
+          if (!asset) continue;
+          const link = document.querySelector(`[data-download="${key}"]`);
+          if (link) link.href = asset.browser_download_url;
+          setText("data-release-size", key, formatSize(asset.size));
+        }
+        const browserDate = formatDate(release.publishedAt);
+        if (browserDate) setText("data-release-date", platform, browserDate);
+        return;
       }
+      setText("data-release-file", platform, release.file);
+      if (platform === "windows" && release.change) setText("data-release-change", platform, release.change);
+      const date = formatDate(release.publishedAt);
+      if (date) setText("data-release-date", platform, date);
       if (!card) return;
       card.href = url;
       card.setAttribute("aria-disabled", "false");
@@ -137,10 +145,9 @@
       }
     };
 
-    const renderReleases = (releases, errors = {}) => {
+    const renderReleases = (releases) => {
       for (const platform of [...Object.keys(repositories), "browser"]) {
-        const release = platform === "browser" ? releases.windows : releases[platform];
-        renderRelease(platform, release, errors[platform]);
+        renderRelease(platform, platform === "browser" ? releases.windows : releases[platform]);
       }
     };
 
@@ -188,6 +195,22 @@
       if (!version) throw new Error("Release tag has no version");
       const asset = selectAsset(release.assets, platform, version);
       if (!asset) throw new Error("No supported release asset");
+      const cleanText = (line) => line
+        .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
+        .replace(/[*_`]/g, "")
+        .replace(/\s+/g, " ")
+        .trim();
+      const lines = String(release.body ?? "").split(/\r?\n/).map((line) => line.trim());
+      const intro = lines.find((line) => line &&
+        !/^#/.test(line) &&
+        !/^[-*+]\s+/.test(line) &&
+        !/^\*\*[^*]+\*\*$/.test(line));
+      const bullet = lines.find((line) => /^[-*+]\s+/.test(line));
+      const change = cleanText(intro || bullet || "").slice(0, 160);
+      const assetLink = (pattern) => release.assets.find((candidate) =>
+        candidate && typeof candidate.name === "string" && pattern.test(candidate.name) &&
+        typeof candidate.browser_download_url === "string" &&
+        /^https:\/\/github\.com\/Redvern\/app\/releases\/download\//i.test(candidate.browser_download_url));
       const notes = {
         windows: "Unsigned",
         android: "Debug-signed / sideload",
@@ -202,6 +225,11 @@
         releaseUrl: release.html_url,
         name: typeof release.name === "string" ? release.name : "",
         publishedAt: typeof release.published_at === "string" ? release.published_at : "",
+        change,
+        browser: platform === "windows" ? {
+          userscript: assetLink(/^Redvern\.user\.js$/i),
+          extension: assetLink(/^Redvern\.extension\.zip$/i),
+        } : null,
       };
     };
 
@@ -216,7 +244,6 @@
         await fetchRelease(platform, repo),
       ])).then((results) => {
         const releases = {};
-        const errors = {};
         for (let index = 0; index < results.length; index += 1) {
           const result = results[index];
           const platform = Object.keys(repositories)[index];
@@ -225,18 +252,9 @@
             releases[key] = release;
           } else if (cached?.releases?.[platform]) {
             releases[platform] = cached.releases[platform];
-          } else {
-            const error = result.reason;
-            errors[platform] = error?.message?.includes("returned 404")
-              ? "No published release is available yet."
-              : error?.message?.includes("returned 403")
-                ? "GitHub is limiting requests. Try again soon."
-                : error?.message?.includes("No supported release asset")
-                  ? "This release has no supported download."
-                  : "Release information is unavailable. Try again soon.";
           }
         }
-        renderReleases(releases, errors);
+        renderReleases(releases);
         try {
           if (Object.keys(releases).length) {
             localStorage.setItem(releaseCacheKey, JSON.stringify({ savedAt: Date.now(), releases }));

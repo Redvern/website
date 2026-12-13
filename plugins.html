@@ -7,28 +7,28 @@ permalink: /plugins
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Plugins — Redvern</title>
-  <meta name="description" content="Browse chat, privacy, accessibility and appearance plugins for Flackle.">
+  <meta name="description" content="Search all Redvern plugins for Flackle, from focus mode and bookmarks to copy tools and small chat tweaks. Every plugin starts off, and the developer badge is built in.">
   <meta name="theme-color" content="#1a0a0a">
   <meta name="color-scheme" content="dark">
   <link rel="canonical" href="https://redvern.bond/plugins">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Redvern">
   <meta property="og:title" content="Plugins — Redvern">
-  <meta property="og:description" content="A growing collection of chat, privacy, accessibility and appearance tools for Flackle.">
+  <meta property="og:description" content="A collection of tools for Flackle on Windows, Android and iOS. Every plugin starts off.">
   <meta property="og:url" content="https://redvern.bond/plugins">
-  <meta property="og:image" content="https://redvern.bond/assets/banner.png">
-  <meta property="og:image:type" content="image/png">
-  <meta property="og:image:width" content="1600">
-  <meta property="og:image:height" content="520">
+  <meta property="og:image" content="https://redvern.bond/assets/banner-og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Redvern, a client mod for Flackle">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Plugins — Redvern">
-  <meta name="twitter:description" content="Browse tools for chat, privacy, accessibility and appearance.">
-  <meta name="twitter:image" content="https://redvern.bond/assets/banner.png">
-  <link rel="icon" href="/assets/favicon.png" type="image/png">
-  <link rel="apple-touch-icon" href="/assets/app-icon.png">
-  <link rel="preload" href="/assets/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=20261213-1">
+  <meta name="twitter:description" content="Browse the full plugin directory for chat, privacy, appearance and utility tools. Every plugin starts off, and the badge is always on.">
+  <meta name="twitter:image" content="https://redvern.bond/assets/banner-og.jpg">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/app-icon.png">
+  <link rel="preload" href="assets/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=20261213-2">
   <noscript>
     <style>
       @media (max-width: 760px) {
@@ -45,7 +45,7 @@ permalink: /plugins
   <header class="site-header" data-header>
     <div class="wrap nav-shell">
       <a class="brand" href="/" aria-label="Redvern, home">
-        <img src="/assets/mark.svg" alt="" width="1024" height="1024">
+        <img src="assets/mark.svg" alt="" width="1024" height="1024">
         <span>redvern</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
@@ -75,7 +75,7 @@ permalink: /plugins
       <a href="/faq"><span>FAQ</span></a>
     </nav>
     <div class="mobile-foot">
-      <p>Windows <span data-release-version="windows">Loading…</span> / Android <span data-release-version="android">Loading…</span> / iOS <span data-release-version="ios">Loading…</span></p>
+      <p>Windows <span data-release-version="windows">1.2.62</span> / Android <span data-release-version="android">1.0.7</span> / iOS <span data-release-version="ios">1.0.18</span></p>
       <a class="button is-primary" href="/download">Get Redvern</a>
       <a class="mobile-github" href="https://github.com/Redvern" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
     </div>
@@ -86,7 +86,7 @@ permalink: /plugins
       <div class="wrap">
         <p class="eyebrow">Plugin directory</p>
         <h1 id="page-title">Plugins</h1>
-        <p class="page-sub">Browse the available tools, search by name or category, then enable the ones you want in Flackle's settings.</p>
+        <p class="page-sub">All available plugins start off. The developer badge is built in and always on, so it is not in this list. Search or filter the plugins, then turn on what you need in Flackle's settings.</p>
       </div>
     </header>
 
@@ -111,10 +111,6 @@ permalink: /plugins
                 <span>All</span>
               </label>
               <label class="plugin-segment">
-                <input type="radio" name="plugin-state" value="always">
-                <span>Always on</span>
-              </label>
-              <label class="plugin-segment">
                 <input type="radio" name="plugin-state" value="off">
                 <span>Off by default</span>
               </label>
@@ -128,103 +124,901 @@ permalink: /plugins
         </div>
 
         <div class="plugin-grid" id="plugin-grid" data-plugin-grid>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Anonymise File Names</h3><div class="plugin-meta"><span class="plugin-tag">Privacy</span><span class="plugin-tag">Media</span><span class="plugin-state is-off">Off by default</span></div><p>Renames files you upload so their original names are never sent.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Better Folders</h3><div class="plugin-meta"><span class="plugin-tag">Organisation</span><span class="plugin-tag">Appearance</span><span class="plugin-state is-off">Off by default</span></div><p>Shows the servers of open folders in a separate sidebar, with options to close folders automatically.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Better Role Context</h3><div class="plugin-meta"><span class="plugin-tag">Roles</span><span class="plugin-tag">Utility</span><span class="plugin-state is-off">Off by default</span></div><p>Right-click a role to copy its colour or ID, or view its icon.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Better Role Dot</h3><div class="plugin-meta"><span class="plugin-tag">Roles</span><span class="plugin-tag">Appearance</span><span class="plugin-state is-off">Off by default</span></div><p>Click the coloured dot on a role to copy its colour.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Better Upload Button</h3><div class="plugin-meta"><span class="plugin-tag">Utility</span><span class="plugin-tag">Shortcuts</span><span class="plugin-state is-off">Off by default</span></div><p>Click the attachment button to pick files straight away. Right-click it for the original menu.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Blur media</h3><div class="plugin-meta"><span class="plugin-tag">Privacy</span><span class="plugin-tag">Look</span><span class="plugin-state is-off">Off by default</span></div><p>Blurs images and video in messages until the pointer is over them.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Bold names</h3><div class="plugin-meta"><span class="plugin-tag">Look</span><span class="plugin-state is-off">Off by default</span></div><p>Makes message author names heavier.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Character Counter</h3><div class="plugin-meta"><span class="plugin-tag">Chat</span><span class="plugin-tag">Utility</span><span class="plugin-state is-off">Off by default</span></div><p>Shows how many characters you have typed and the message limit under the message box.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Clean tracking links</h3><div class="plugin-meta"><span class="plugin-tag">Chat</span><span class="plugin-tag">Privacy</span><span class="plugin-state is-off">Off by default</span></div><p>Remove common tracking parameters when links are shared in chat.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Clear URLs</h3><div class="plugin-meta"><span class="plugin-tag">Chat</span><span class="plugin-tag">Privacy</span><span class="plugin-state is-off">Off by default</span></div><p>Removes tracking junk like ?si= and utm_ from links before you send them.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Clock</h3><div class="plugin-meta"><span class="plugin-tag">Utility</span><span class="plugin-state is-off">Off by default</span></div><p>Shows the local time in the corner of the app.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Compact chat</h3><div class="plugin-meta"><span class="plugin-tag">Look</span><span class="plugin-state is-off">Off by default</span></div><p>Tighter message rows, so more conversation fits on screen.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Composer character count</h3><div class="plugin-meta"><span class="plugin-tag">Chat</span><span class="plugin-tag">Utility</span><span class="plugin-state is-off">Off by default</span></div><p>Show a live character count while writing a message.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Copy as quote</h3><div class="plugin-meta"><span class="plugin-tag">Chat</span><span class="plugin-tag">Utility</span><span class="plugin-state is-off">Off by default</span></div><p>Copies a message as a block quote with its author.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Copy message ID</h3><div class="plugin-meta"><span class="plugin-tag">Utility</span><span class="plugin-state is-off">Off by default</span></div><p>Adds Copy message ID to the message menu.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Copy message link</h3><div class="plugin-meta"><span class="plugin-tag">Chat</span><span class="plugin-tag">Utility</span><span class="plugin-state is-off">Off by default</span></div><p>Copy a link that opens the current chat at a selected message.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Copy message text</h3><div class="plugin-meta"><span class="plugin-tag">Chat</span><span class="plugin-tag">Utility</span><span class="plugin-state is-off">Off by default</span></div><p>Adds a context menu action to copy a message's plain text.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Copy User URLs</h3><div class="plugin-meta"><span class="plugin-tag">Utility</span><span class="plugin-tag">Shortcuts</span><span class="plugin-state is-off">Off by default</span></div><p>Adds Copy User URL to the user right-click menu, next to Open Full Profile.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Custom Sounds</h3><div class="plugin-meta"><span class="plugin-tag">Customisation</span><span class="plugin-tag">Notifications</span><span class="plugin-state is-off">Off by default</span></div><p>Change, mute or set the volume of every sound Flackle makes. You can use your own audio files and share sound packs.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>DeArrow</h3><div class="plugin-meta"><span class="plugin-tag">Appearance</span><span class="plugin-tag">Media</span><span class="plugin-state is-off">Off by default</span></div><p>Replaces clickbait YouTube embed titles and thumbnails with community-submitted ones from DeArrow. Hover a title to see the original.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Focus mode</h3><div class="plugin-meta"><span class="plugin-tag">Chat</span><span class="plugin-tag">Utility</span><span class="plugin-state is-off">Off by default</span></div><p>One switch hides unread dots and typing indicators.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>GIF Button</h3><div class="plugin-meta"><span class="plugin-tag">Chat</span><span class="plugin-state is-off">Off by default</span></div><p>Adds a GIF button next to the emoji button in the message box that opens the GIF picker directly.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Hide embeds</h3><div class="plugin-meta"><span class="plugin-tag">Look</span><span class="plugin-state is-off">Off by default</span></div><p>Hides link previews and embeds under messages.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Hide reactions</h3><div class="plugin-meta"><span class="plugin-tag">Look</span><span class="plugin-state is-off">Off by default</span></div><p>Hides reaction pills under messages.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Hide typing</h3><div class="plugin-meta"><span class="plugin-tag">Look</span><span class="plugin-state is-off">Off by default</span></div><p>Hides typing indicators in channels and direct messages.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>High contrast</h3><div class="plugin-meta"><span class="plugin-tag">Look</span><span class="plugin-state is-off">Off by default</span></div><p>Brighter text and clearer borders for dim screens.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Horizontal Server List</h3><div class="plugin-meta"><span class="plugin-tag">Appearance</span><span class="plugin-tag">Organisation</span><span class="plugin-state is-off">Off by default</span></div><p>Moves the server list from the left side into a bar across the top of Flackle, with the channel list and chat below it.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Hover highlight</h3><div class="plugin-meta"><span class="plugin-tag">Look</span><span class="plugin-state is-off">Off by default</span></div><p>Tints a message row when the pointer is over it.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Idle Status</h3><div class="plugin-meta"><span class="plugin-tag">Utility</span><span class="plugin-tag">Privacy</span><span class="plugin-state is-off">Off by default</span></div><p>Adds Idle to your status menu so you can go idle by hand. You stay idle until you pick another status.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Image Zoom</h3><div class="plugin-meta"><span class="plugin-tag">Media</span><span class="plugin-tag">Utility</span><span class="plugin-state is-off">Off by default</span></div><p>Hold the mouse on an opened image to see a magnifying lens. Scroll to change the zoom, Shift + scroll to change the lens size.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Keep Current Channel</h3><div class="plugin-meta"><span class="plugin-tag">Utility</span><span class="plugin-tag">Organisation</span><span class="plugin-state is-off">Off by default</span></div><p>Reopens the channel or DM you were in when Flackle starts.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Keyword Alerts</h3><div class="plugin-meta"><span class="plugin-tag">Notifications</span><span class="plugin-tag">Chat</span><span class="plugin-state is-off">Off by default</span></div><p>Notifies you when someone says one of your keywords in a server, like your name or a game.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Keyword highlight</h3><div class="plugin-meta"><span class="plugin-tag">Chat</span><span class="plugin-state is-off">Off by default</span></div><p>Puts a coloured bar on messages that use your words.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Media controls</h3><div class="plugin-meta"><span class="plugin-tag">Chat</span><span class="plugin-tag">Media</span><span class="plugin-state is-off">Off by default</span></div><p>Show native controls on videos embedded in chat.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Mention Avatars</h3><div class="plugin-meta"><span class="plugin-tag">Appearance</span><span class="plugin-tag">Chat</span><span class="plugin-state is-off">Off by default</span></div><p>Shows the user's avatar next to @mentions in messages and in the message box.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Message Click Actions</h3><div class="plugin-meta"><span class="plugin-tag">Chat</span><span class="plugin-tag">Shortcuts</span><span class="plugin-state is-off">Off by default</span></div><p>Double-click a message to reply, or your own message to edit it. Double-click it again to cancel the reply. Hold Backspace and click a message to delete it.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Message dividers</h3><div class="plugin-meta"><span class="plugin-tag">Look</span><span class="plugin-state is-off">Off by default</span></div><p>Draws a faint line between messages.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Message font size</h3><div class="plugin-meta"><span class="plugin-tag">Chat</span><span class="plugin-tag">Accessibility</span><span class="plugin-state is-off">Off by default</span></div><p>Set the size of message text to suit your screen.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Message Logger</h3><div class="plugin-meta"><span class="plugin-tag">Chat</span><span class="plugin-tag">Utility</span><span class="plugin-state is-off">Off by default</span></div><p>Keeps deleted messages visible and shows the earlier versions of edited messages. Logs last until you leave the chat.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Message times</h3><div class="plugin-meta"><span class="plugin-tag">Chat</span><span class="plugin-state is-off">Off by default</span></div><p>Hover a message to see when it was sent, and how long ago that was.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>More Quick Reactions</h3><div class="plugin-meta"><span class="plugin-tag">Chat</span><span class="plugin-tag">Shortcuts</span><span class="plugin-state is-off">Off by default</span></div><p>Adds your favorite and most used emoji to the message hover bar for one-click reactions. Right-click an emoji in the picker to favorite it.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Mutual Group DMs</h3><div class="plugin-meta"><span class="plugin-tag">Social</span><span class="plugin-tag">Profiles</span><span class="plugin-state is-off">Off by default</span></div><p>Shows the group DMs and servers you share with someone on their profile card.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>New Guild Settings</h3><div class="plugin-meta"><span class="plugin-tag">Servers</span><span class="plugin-tag">Notifications</span><span class="plugin-state is-off">Off by default</span></div><p>Applies your chosen mute and notification settings to servers you join.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>No Category Images</h3><div class="plugin-meta"><span class="plugin-tag">Appearance</span><span class="plugin-tag">Servers</span><span class="plugin-state is-off">Off by default</span></div><p>Hides the banner images servers put behind their channel categories.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>No Pending Count</h3><div class="plugin-meta"><span class="plugin-tag">Appearance</span><span class="plugin-tag">Friends</span><span class="plugin-state is-off">Off by default</span></div><p>Hides the pending friend request count on the Friends button and the Pending tab.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>No Typing Animation</h3><div class="plugin-meta"><span class="plugin-tag">Appearance</span><span class="plugin-tag">Accessibility</span><span class="plugin-state is-off">Off by default</span></div><p>Stops the bouncing dots in typing indicators.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>One Ping Per DM</h3><div class="plugin-meta"><span class="plugin-tag">Notifications</span><span class="plugin-tag">Chat</span><span class="plugin-state is-off">Off by default</span></div><p>Only pings once for unread DMs and group chats. Open the chat to get pinged again.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Open In App</h3><div class="plugin-meta"><span class="plugin-tag">Utility</span><span class="plugin-tag">Media</span><span class="plugin-state is-off">Off by default</span></div><p>Opens Spotify, Steam, Epic Games and Tidal links in their desktop apps instead of your browser.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Owner Crown</h3><div class="plugin-meta"><span class="plugin-tag">Appearance</span><span class="plugin-tag">Servers</span><span class="plugin-state is-off">Off by default</span></div><p>Shows a crown next to the server owner in the member list, chat and voice channels.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Picture in Picture</h3><div class="plugin-meta"><span class="plugin-tag">Media</span><span class="plugin-tag">Utility</span><span class="plugin-state is-off">Off by default</span></div><p>Adds a picture-in-picture button to the corner of videos.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Pin DMs</h3><div class="plugin-meta"><span class="plugin-tag">Friends</span><span class="plugin-tag">Organisation</span><span class="plugin-state is-off">Off by default</span></div><p>Pin DMs into your own categories at the top of your DM list. Right-click a DM to pin it, and right-click a category to rename, move or delete it.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Preview Message</h3><div class="plugin-meta"><span class="plugin-tag">Chat</span><span class="plugin-tag">Utility</span><span class="plugin-state is-off">Off by default</span></div><p>Shows a live preview of your message as you type. Click the eye button next to the message box to turn it on or off.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Profile links</h3><div class="plugin-meta"><span class="plugin-tag">Chat</span><span class="plugin-tag">Utility</span><span class="plugin-state is-off">Off by default</span></div><p>Right-click a user to copy their ID or open their profile in your browser.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Quick Delete</h3><div class="plugin-meta"><span class="plugin-tag">Utility</span><span class="plugin-tag">Shortcuts</span><span class="plugin-state is-off">Off by default</span></div><p>Click Delete on a message to delete it instantly instead of holding the button. Optionally require Shift.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Quick Mention</h3><div class="plugin-meta"><span class="plugin-tag">Chat</span><span class="plugin-tag">Shortcuts</span><span class="plugin-state is-off">Off by default</span></div><p>Adds a quick mention button to the message actions bar.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Quick Reply</h3><div class="plugin-meta"><span class="plugin-tag">Chat</span><span class="plugin-tag">Shortcuts</span><span class="plugin-state is-off">Off by default</span></div><p>Reply to (Ctrl + Up/Down) and edit (Ctrl + Shift + Up/Down) messages with keyboard shortcuts.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Quick switcher</h3><div class="plugin-meta"><span class="plugin-tag">Chat</span><span class="plugin-tag">Utility</span><span class="plugin-state is-off">Off by default</span></div><p>Press Ctrl+K to jump to any channel or direct message.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Reduce motion</h3><div class="plugin-meta"><span class="plugin-tag">Look</span><span class="plugin-tag">Utility</span><span class="plugin-state is-off">Off by default</span></div><p>Stops animations and smooth scrolling.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Reduced Motion</h3><div class="plugin-meta"><span class="plugin-tag">Accessibility</span><span class="plugin-tag">Appearance</span><span class="plugin-state is-off">Off by default</span></div><p>Turns off every animation and transition in Flackle, including smooth scrolling and the Settings slide-in. Changes happen instantly, and GIFs freeze while Flackle isn't focused.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Relationship Notifier</h3><div class="plugin-meta"><span class="plugin-tag">Notifications</span><span class="plugin-tag">Friends</span><span class="plugin-state is-off">Off by default</span></div><p>Notifies you when a friend removes you, a friend request is cancelled, or you're removed from a server or group.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Replace Google Search</h3><div class="plugin-meta"><span class="plugin-tag">Utility</span><span class="plugin-tag">Chat</span><span class="plugin-state is-off">Off by default</span></div><p>Right-click a message, or selected text in it, to search it with the search engine of your choice.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Reply Notifier</h3><div class="plugin-meta"><span class="plugin-tag">Notifications</span><span class="plugin-tag">Chat</span><span class="plugin-state is-off">Off by default</span></div><p>Pings you like a DM when someone replies to you in a server, and shows where with a link to the message.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Reverse Image Search</h3><div class="plugin-meta"><span class="plugin-tag">Utility</span><span class="plugin-tag">Media</span><span class="plugin-state is-off">Off by default</span></div><p>Right-click a message with an image to reverse search it with Google Lens, Yandex, SauceNAO and more.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Role Color Everywhere</h3><div class="plugin-meta"><span class="plugin-tag">Roles</span><span class="plugin-tag">Appearance</span><span class="plugin-state is-off">Off by default</span></div><p>Adds the top role colour anywhere possible: mentions, the message box, member list headers and optionally messages.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Rounded avatars</h3><div class="plugin-meta"><span class="plugin-tag">Look</span><span class="plugin-state is-off">Off by default</span></div><p>Gives avatars in the conversation a softer, rounded shape.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Save Image</h3><div class="plugin-meta"><span class="plugin-tag">Media</span><span class="plugin-tag">Utility</span><span class="plugin-state is-off">Off by default</span></div><p>Adds Save Image to the right-click menu of images in chat and in the image viewer, and to View Icons' avatar and banner viewer.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Screenshare PiP</h3><div class="plugin-meta"><span class="plugin-tag">Voice</span><span class="plugin-state is-off">Off by default</span></div><p>Pop a screenshare out into a floating picture-in-picture window. Hover a screenshare and click the button, or press Alt+P.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Scroll to top</h3><div class="plugin-meta"><span class="plugin-tag">Chat</span><span class="plugin-tag">Utility</span><span class="plugin-state is-off">Off by default</span></div><p>Shows a button to jump back to the newest messages.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Server Info</h3><div class="plugin-meta"><span class="plugin-tag">Servers</span><span class="plugin-tag">Utility</span><span class="plugin-state is-off">Off by default</span></div><p>Allows you to view info about a server.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Show Hidden Things</h3><div class="plugin-meta"><span class="plugin-tag">Servers</span><span class="plugin-tag">Utility</span><span class="plugin-state is-off">Off by default</span></div><p>Displays various hidden &amp; moderator-only things regardless of permissions, like member timeouts and how long they have left.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Show Me Your Name</h3><div class="plugin-meta"><span class="plugin-tag">Chat</span><span class="plugin-tag">Appearance</span><span class="plugin-state is-off">Off by default</span></div><p>Shows usernames next to display names and nicknames in chat and the member list.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Silent Typing</h3><div class="plugin-meta"><span class="plugin-tag">Chat</span><span class="plugin-tag">Privacy</span><span class="plugin-state is-off">Off by default</span></div><p>Hide that you are typing, and optionally hide when others are typing.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Slash to search</h3><div class="plugin-meta"><span class="plugin-tag">Chat</span><span class="plugin-tag">Utility</span><span class="plugin-state is-off">Off by default</span></div><p>Press / anywhere outside the composer to open search.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Smaller images</h3><div class="plugin-meta"><span class="plugin-tag">Look</span><span class="plugin-state is-off">Off by default</span></div><p>Caps image and video size in messages.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Sort Friend Requests</h3><div class="plugin-meta"><span class="plugin-tag">Friends</span><span class="plugin-tag">Organisation</span><span class="plugin-state is-off">Off by default</span></div><p>Sorts friend requests by date of receipt.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Spoiler styling</h3><div class="plugin-meta"><span class="plugin-tag">Chat</span><span class="plugin-tag">Appearance</span><span class="plugin-state is-off">Off by default</span></div><p>Make concealed spoiler text easier to spot and reveal deliberately.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Stay In Call</h3><div class="plugin-meta"><span class="plugin-tag">Voice</span><span class="plugin-tag">Utility</span><span class="plugin-state is-off">Off by default</span></div><p>Rejoins your call when Flackle disconnects you for being alone in it.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Text Replace</h3><div class="plugin-meta"><span class="plugin-tag">Chat</span><span class="plugin-tag">Utility</span><span class="plugin-state is-off">Off by default</span></div><p>Swaps your own shortcuts for longer text when you send a message, like brb for be right back.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Theme clock</h3><div class="plugin-meta"><span class="plugin-tag">Look</span><span class="plugin-tag">Utility</span><span class="plugin-state is-off">Off by default</span></div><p>Switches between a day theme and a night theme at the hours you set.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Translate</h3><div class="plugin-meta"><span class="plugin-tag">Chat</span><span class="plugin-tag">Utility</span><span class="plugin-state is-off">Off by default</span></div><p>Translate messages with Google Translate.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Typing Indicator</h3><div class="plugin-meta"><span class="plugin-tag">Notifications</span><span class="plugin-tag">Appearance</span><span class="plugin-tag">Servers</span><span class="plugin-state is-off">Off by default</span></div><p>Adds an indicator if someone is typing on a channel.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Typing Tweaks</h3><div class="plugin-meta"><span class="plugin-tag">Appearance</span><span class="plugin-tag">Customisation</span><span class="plugin-state is-off">Off by default</span></div><p>Show avatars and role colours in the typing indicator.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Underlined links</h3><div class="plugin-meta"><span class="plugin-tag">Look</span><span class="plugin-state is-off">Off by default</span></div><p>Links in messages get an underline.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Unlocked Avatar Zoom</h3><div class="plugin-meta"><span class="plugin-tag">Media</span><span class="plugin-tag">Appearance</span><span class="plugin-state is-off">Off by default</span></div><p>Crop and zoom your avatar or banner before uploading, as far in as you like. Works with animated GIFs too.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>User Notes</h3><div class="plugin-meta"><span class="plugin-tag">Social</span><span class="plugin-tag">Profiles</span><span class="plugin-state is-off">Off by default</span></div><p>Adds a private note to anyone's profile.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>View Icons</h3><div class="plugin-meta"><span class="plugin-tag">Media</span><span class="plugin-tag">Utility</span><span class="plugin-state is-off">Off by default</span></div><p>Adds View Avatar, View Banner and View Icon entries to the user, server and group context menus, and to the ⋯ menu on profiles. Click a profile's avatar or banner to view it.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>View Raw</h3><div class="plugin-meta"><span class="plugin-tag">Developers</span><span class="plugin-tag">Utility</span><span class="plugin-state is-off">Off by default</span></div><p>Copy and view the raw content/data of any message, channel, server or user.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Who Reacted</h3><div class="plugin-meta"><span class="plugin-tag">Chat</span><span class="plugin-tag">Reactions</span><span class="plugin-state is-off">Off by default</span></div><p>Renders the avatars of users who reacted to a message.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>Wide message column</h3><div class="plugin-meta"><span class="plugin-tag">Chat</span><span class="plugin-tag">Appearance</span><span class="plugin-state is-off">Off by default</span></div><p>Use more of the available chat width for long messages.</p></article>
-          <article class="plugin-card" data-plugin-card data-status="off"><h3>YouTube Ad Block</h3><div class="plugin-meta"><span class="plugin-tag">Media</span><span class="plugin-tag">Utility</span><span class="plugin-state is-off">Off by default</span></div><p>Blocks ads in YouTube embeds using AdGuard's Block YouTube Ads script. Applies to embeds opened after it is turned on.</p></article>
-          <div class="plugin-empty" data-plugin-empty role="status" hidden><p>No plugins match.</p><button class="plugin-clear" type="button" data-plugin-clear>Clear filters</button></div>
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Anonymise File Names</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Privacy</span>
+              <span class="plugin-tag">Media</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Renames files you upload so their original names are never sent.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Better Folders</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Organisation</span>
+              <span class="plugin-tag">Appearance</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Shows the servers of open folders in a separate sidebar, with options to close folders automatically.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Better Role Context</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Roles</span>
+              <span class="plugin-tag">Utility</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Right-click a role to copy its colour or ID, or view its icon.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Better Role Dot</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Roles</span>
+              <span class="plugin-tag">Appearance</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Click the coloured dot on a role to copy its colour.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Better Upload Button</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Utility</span>
+              <span class="plugin-tag">Shortcuts</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Click the attachment button to pick files straight away. Right-click it for the original menu.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Blur media</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Privacy</span>
+              <span class="plugin-tag">Look</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Blurs images and video in messages until the pointer is over them.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Bold names</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Look</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Makes message author names heavier.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Character Counter</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Chat</span>
+              <span class="plugin-tag">Utility</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Shows how many characters you have typed and the message limit under the message box.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Clean tracking links</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Chat</span>
+              <span class="plugin-tag">Privacy</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Remove common tracking parameters when links are shared in chat.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Clear URLs</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Chat</span>
+              <span class="plugin-tag">Privacy</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Removes tracking junk like ?si= and utm_ from links before you send them.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Clock</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Utility</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Shows the local time in the corner of the app.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Compact chat</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Look</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Tighter message rows, so more conversation fits on screen.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Composer character count</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Chat</span>
+              <span class="plugin-tag">Utility</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Show a live character count while writing a message.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Copy as quote</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Chat</span>
+              <span class="plugin-tag">Utility</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Copies a message as a block quote with its author.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Copy message ID</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Utility</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Adds Copy message ID to the message menu.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Copy message link</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Chat</span>
+              <span class="plugin-tag">Utility</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Copy a link that opens the current chat at a selected message.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Copy message text</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Chat</span>
+              <span class="plugin-tag">Utility</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Adds a context menu action to copy a message&#39;s plain text.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Copy User URLs</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Utility</span>
+              <span class="plugin-tag">Shortcuts</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Adds Copy User URL to the user right-click menu, next to Open Full Profile.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Custom Sounds</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Customisation</span>
+              <span class="plugin-tag">Notifications</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Change, mute or set the volume of every sound Flackle makes. You can use your own audio files and share sound packs.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>DeArrow</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Appearance</span>
+              <span class="plugin-tag">Media</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Replaces clickbait YouTube embed titles and thumbnails with community-submitted ones from DeArrow. Hover a title to see the original.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Focus mode</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Chat</span>
+              <span class="plugin-tag">Utility</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>One switch hides unread dots and typing indicators.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>GIF Button</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Chat</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Adds a GIF button next to the emoji button in the message box that opens the GIF picker directly.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Hide embeds</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Look</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Hides link previews and embeds under messages.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Hide reactions</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Look</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Hides reaction pills under messages.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Hide typing</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Look</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Hides typing indicators in channels and direct messages.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>High contrast</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Look</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Brighter text and clearer borders for dim screens.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Horizontal Server List</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Appearance</span>
+              <span class="plugin-tag">Organisation</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Moves the server list from the left side into a bar across the top of Flackle, with the channel list and chat below it.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Hover highlight</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Look</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Tints a message row when the pointer is over it.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Idle Status</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Utility</span>
+              <span class="plugin-tag">Privacy</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Adds Idle to your status menu so you can go idle by hand. You stay idle until you pick another status.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Image Zoom</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Media</span>
+              <span class="plugin-tag">Utility</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Hold the mouse on an opened image to see a magnifying lens. Scroll to change the zoom, Shift + scroll to change the lens size.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Keep Current Channel</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Utility</span>
+              <span class="plugin-tag">Organisation</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Reopens the channel or DM you were in when Flackle starts.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Keyword Alerts</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Notifications</span>
+              <span class="plugin-tag">Chat</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Notifies you when someone says one of your keywords in a server, like your name or a game.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Keyword highlight</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Chat</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Puts a coloured bar on messages that use your words.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Media controls</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Chat</span>
+              <span class="plugin-tag">Media</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Show native controls on videos embedded in chat.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Mention Avatars</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Appearance</span>
+              <span class="plugin-tag">Chat</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Shows the user&#39;s avatar next to @mentions in messages and in the message box.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Message Click Actions</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Chat</span>
+              <span class="plugin-tag">Shortcuts</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Double-click a message to reply, or your own message to edit it. Double-click it again to cancel the reply. Hold Backspace and click a message to delete it.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Message dividers</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Look</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Draws a faint line between messages.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Message font size</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Chat</span>
+              <span class="plugin-tag">Accessibility</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Set the size of message text to suit your screen.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Message Logger</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Chat</span>
+              <span class="plugin-tag">Utility</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Keeps deleted messages visible and shows the earlier versions of edited messages. Logs last until you leave the chat.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Message times</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Chat</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Hover a message to see when it was sent, and how long ago that was.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>More Quick Reactions</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Chat</span>
+              <span class="plugin-tag">Shortcuts</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Adds your favorite and most used emoji to the message hover bar for one-click reactions. Right-click an emoji in the picker to favorite it.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Mutual Group DMs</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Social</span>
+              <span class="plugin-tag">Profiles</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Shows the group DMs and servers you share with someone on their profile card.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>New Guild Settings</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Servers</span>
+              <span class="plugin-tag">Notifications</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Applies your chosen mute and notification settings to servers you join.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>No Category Images</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Appearance</span>
+              <span class="plugin-tag">Servers</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Hides the banner images servers put behind their channel categories.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>No Pending Count</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Appearance</span>
+              <span class="plugin-tag">Friends</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Hides the pending friend request count on the Friends button and the Pending tab.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>No Typing Animation</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Appearance</span>
+              <span class="plugin-tag">Accessibility</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Stops the bouncing dots in typing indicators.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>One Ping Per DM</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Notifications</span>
+              <span class="plugin-tag">Chat</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Only pings once for unread DMs and group chats. Open the chat to get pinged again.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Open In App</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Utility</span>
+              <span class="plugin-tag">Media</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Opens Spotify, Steam, Epic Games and Tidal links in their desktop apps instead of your browser.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Owner Crown</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Appearance</span>
+              <span class="plugin-tag">Servers</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Shows a crown next to the server owner in the member list, chat and voice channels.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Picture in Picture</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Media</span>
+              <span class="plugin-tag">Utility</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Adds a picture-in-picture button to the corner of videos.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Pin DMs</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Friends</span>
+              <span class="plugin-tag">Organisation</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Pin DMs into your own categories at the top of your DM list. Right-click a DM to pin it, and right-click a category to rename, move or delete it.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Preview Message</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Chat</span>
+              <span class="plugin-tag">Utility</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Shows a live preview of your message as you type. Click the eye button next to the message box to turn it on or off.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Profile links</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Chat</span>
+              <span class="plugin-tag">Utility</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Right-click a user to copy their ID or open their profile in your browser.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Quick Delete</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Utility</span>
+              <span class="plugin-tag">Shortcuts</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Click Delete on a message to delete it instantly instead of holding the button. Optionally require Shift.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Quick Mention</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Chat</span>
+              <span class="plugin-tag">Shortcuts</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Adds a quick mention button to the message actions bar.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Quick Reply</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Chat</span>
+              <span class="plugin-tag">Shortcuts</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Reply to (Ctrl + Up/Down) and edit (Ctrl + Shift + Up/Down) messages with keyboard shortcuts.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Quick switcher</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Chat</span>
+              <span class="plugin-tag">Utility</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Press Ctrl+K to jump to any channel or direct message.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Reduce motion</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Look</span>
+              <span class="plugin-tag">Utility</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Stops animations and smooth scrolling.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Reduced Motion</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Accessibility</span>
+              <span class="plugin-tag">Appearance</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Turns off every animation and transition in Flackle, including smooth scrolling and the Settings slide-in. Changes happen instantly, and GIFs freeze while Flackle isn&#39;t focused.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Relationship Notifier</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Notifications</span>
+              <span class="plugin-tag">Friends</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Notifies you when a friend removes you, a friend request is cancelled, or you&#39;re removed from a server or group.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Replace Google Search</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Utility</span>
+              <span class="plugin-tag">Chat</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Right-click a message, or selected text in it, to search it with the search engine of your choice.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Reply Notifier</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Notifications</span>
+              <span class="plugin-tag">Chat</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Pings you like a DM when someone replies to you in a server, and shows where with a link to the message.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Reverse Image Search</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Utility</span>
+              <span class="plugin-tag">Media</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Right-click a message with an image to reverse search it with Google Lens, Yandex, SauceNAO and more.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Role Color Everywhere</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Roles</span>
+              <span class="plugin-tag">Appearance</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Adds the top role colour anywhere possible: mentions, the message box, member list headers and optionally messages.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Rounded avatars</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Look</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Gives avatars in the conversation a softer, rounded shape.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Save Image</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Media</span>
+              <span class="plugin-tag">Utility</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Adds Save Image to the right-click menu of images in chat and in the image viewer, and to View Icons&#39; avatar and banner viewer.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Screenshare PiP</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Voice</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Pop a screenshare out into a floating picture-in-picture window. Hover a screenshare and click the button, or press Alt+P.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Scroll to top</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Chat</span>
+              <span class="plugin-tag">Utility</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Shows a button to jump back to the newest messages.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Server Info</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Servers</span>
+              <span class="plugin-tag">Utility</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Allows you to view info about a server.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Show Hidden Things</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Servers</span>
+              <span class="plugin-tag">Utility</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Displays various hidden &amp; moderator-only things regardless of permissions, like member timeouts and how long they have left.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Show Me Your Name</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Chat</span>
+              <span class="plugin-tag">Appearance</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Shows usernames next to display names and nicknames in chat and the member list.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Silent Typing</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Chat</span>
+              <span class="plugin-tag">Privacy</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Hide that you are typing, and optionally hide when others are typing.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Slash to search</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Chat</span>
+              <span class="plugin-tag">Utility</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Press / anywhere outside the composer to open search.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Smaller images</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Look</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Caps image and video size in messages.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Sort Friend Requests</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Friends</span>
+              <span class="plugin-tag">Organisation</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Sorts friend requests by date of receipt.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Spoiler styling</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Chat</span>
+              <span class="plugin-tag">Appearance</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Make concealed spoiler text easier to spot and reveal deliberately.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Stay In Call</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Voice</span>
+              <span class="plugin-tag">Utility</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Rejoins your call when Flackle disconnects you for being alone in it.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Text Replace</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Chat</span>
+              <span class="plugin-tag">Utility</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Swaps your own shortcuts for longer text when you send a message, like brb for be right back.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Theme clock</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Look</span>
+              <span class="plugin-tag">Utility</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Switches between a day theme and a night theme at the hours you set.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Translate</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Chat</span>
+              <span class="plugin-tag">Utility</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Translate messages with Google Translate.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Typing Indicator</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Notifications</span>
+              <span class="plugin-tag">Appearance</span>
+              <span class="plugin-tag">Servers</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Adds an indicator if someone is typing on a channel.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Typing Tweaks</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Appearance</span>
+              <span class="plugin-tag">Customisation</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Show avatars and role colours in the typing indicator.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Underlined links</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Look</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Links in messages get an underline.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Unlocked Avatar Zoom</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Media</span>
+              <span class="plugin-tag">Appearance</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Crop and zoom your avatar or banner before uploading, as far in as you like. Works with animated GIFs too.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>User Notes</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Social</span>
+              <span class="plugin-tag">Profiles</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Adds a private note to anyone&#39;s profile.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>View Icons</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Media</span>
+              <span class="plugin-tag">Utility</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Adds View Avatar, View Banner and View Icon entries to the user, server and group context menus, and to the ⋯ menu on profiles. Click a profile&#39;s avatar or banner to view it.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>View Raw</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Developers</span>
+              <span class="plugin-tag">Utility</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Copy and view the raw content/data of any message, channel, server or user.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Who Reacted</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Chat</span>
+              <span class="plugin-tag">Reactions</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Renders the avatars of users who reacted to a message.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>Wide message column</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Chat</span>
+              <span class="plugin-tag">Appearance</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Use more of the available chat width for long messages.</p>
+          </article>
+
+          <article class="plugin-card" data-plugin-card data-status="off"
+            <h3>YouTube Ad Block</h3>
+            <div class="plugin-meta">
+              <span class="plugin-tag">Media</span>
+              <span class="plugin-tag">Utility</span>
+              <span class="plugin-state is-off">Off by default</span>
+            </div>
+            <p>Blocks ads in YouTube embeds using AdGuard&#39;s Block YouTube Ads script. Applies to embeds opened after it is turned on.</p>
+          </article>
+
+          <div class="plugin-empty" data-plugin-empty role="status" hidden>
+            <p>No plugins match.</p>
+            <button class="plugin-clear" type="button" data-plugin-clear>Clear filters</button>
+          </div>
         </div>
+
         <div class="cta-panel">
           <div>
             <p class="eyebrow">Find them</p>
             <h2>Inside the settings.</h2>
-            <p>Open the Redvern settings in Flackle. Plugins sit next to QuickCSS and Cloud Sync. Choose the plugins that fit the way you use Flackle.</p>
+            <p>Open the Redvern settings in Flackle. Plugins sit next to QuickCSS and Cloud Sync. All plugins start off; switch on what you need. The developer badge stays on.</p>
           </div>
           <div class="cta-actions">
             <a class="button is-primary" href="/screens">See the settings</a>
@@ -252,6 +1046,6 @@ permalink: /plugins
     </div>
   </footer>
 
-  <script src="/app.js?v=20261213-1" defer></script>
+  <script src="app.js?v=20261213-5" defer></script>
 </body>
 </html>

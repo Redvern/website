@@ -7,7 +7,7 @@ permalink: /features
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Features — Redvern</title>
-  <meta name="description" content="Plugins, themes, QuickCSS, Cloud Sync, account tools and native builds. See what Redvern adds to Flackle.">
+  <meta name="description" content="Plugins, themes, live QuickCSS, Cloud Sync, an account switcher and native Android and iOS builds. See what Redvern adds to Flackle.">
   <meta name="theme-color" content="#1a0a0a">
   <meta name="color-scheme" content="dark">
   <link rel="canonical" href="https://redvern.bond/features">
@@ -16,19 +16,19 @@ permalink: /features
   <meta property="og:title" content="Features — Redvern">
   <meta property="og:description" content="Plugins, themes, live QuickCSS, Cloud Sync, an account switcher and native builds.">
   <meta property="og:url" content="https://redvern.bond/features">
-  <meta property="og:image" content="https://redvern.bond/assets/banner.png">
-  <meta property="og:image:type" content="image/png">
-  <meta property="og:image:width" content="1600">
-  <meta property="og:image:height" content="520">
+  <meta property="og:image" content="https://redvern.bond/assets/banner-og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Redvern, a client mod for Flackle">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Features — Redvern">
   <meta name="twitter:description" content="Plugins, themes, QuickCSS, Cloud Sync and native builds for Flackle.">
-  <meta name="twitter:image" content="https://redvern.bond/assets/banner.png">
-  <link rel="icon" href="/assets/favicon.png" type="image/png">
-  <link rel="apple-touch-icon" href="/assets/app-icon.png">
-  <link rel="preload" href="/assets/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/styles.css?v=20261213-1">
+  <meta name="twitter:image" content="https://redvern.bond/assets/banner-og.jpg">
+  <link rel="icon" href="assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/app-icon.png">
+  <link rel="preload" href="assets/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css?v=20261213-2">
   <noscript>
     <style>
       @media (max-width: 760px) {
@@ -45,7 +45,7 @@ permalink: /features
   <header class="site-header" data-header>
     <div class="wrap nav-shell">
       <a class="brand" href="/" aria-label="Redvern, home">
-        <img src="/assets/mark.svg" alt="" width="1024" height="1024">
+        <img src="assets/mark.svg" alt="" width="1024" height="1024">
         <span>redvern</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
@@ -75,7 +75,7 @@ permalink: /features
       <a href="/faq"><span>FAQ</span></a>
     </nav>
     <div class="mobile-foot">
-      <p>Windows <span data-release-version="windows">Loading…</span> / Android <span data-release-version="android">Loading…</span> / iOS <span data-release-version="ios">Loading…</span></p>
+      <p>Windows <span data-release-version="windows">1.2.62</span> / Android <span data-release-version="android">1.0.7</span> / iOS <span data-release-version="ios">1.0.18</span></p>
       <a class="button is-primary" href="/download">Get Redvern</a>
       <a class="mobile-github" href="https://github.com/Redvern" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
     </div>
@@ -86,7 +86,7 @@ permalink: /features
       <div class="wrap">
         <p class="eyebrow">Features</p>
         <h1 id="page-title">Everything Redvern adds.</h1>
-        <p class="page-sub">A growing set of plugins, themes and tools that stay out of the way. One mod, on every platform.</p>
+        <p class="page-sub">Plugins, themes and a small set of tools that stay out of the way. The developer badge is built in and always on. One mod, on every platform.</p>
       </div>
     </header>
 
@@ -100,8 +100,18 @@ permalink: /features
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3v5M15 3v5M7 8h10v4a5 5 0 0 1-10 0V8ZM12 17v4"/></svg>
             </span>
             <h3>Plugins</h3>
-            <p>Browse tools for chat, privacy, accessibility, media and everyday Flackle use. Enable the ones you want in settings.</p>
-            <a class="feature-link" href="/plugins">Browse plugins <span aria-hidden="true">→</span></a>
+            <p>Browse tools for chat, privacy, appearance and everyday tasks. Turn on the plugins you need in Flackle settings. The developer badge is part of Redvern and always shows.</p>
+            <ul class="chip-row" aria-label="Included plugins">
+              <li class="chip">Focus mode</li>
+              <li class="chip">Bookmarks</li>
+              <li class="chip">Quick switcher</li>
+              <li class="chip">Theme clock</li>
+              <li class="chip">Message times</li>
+              <li class="chip">Keyword highlight</li>
+              <li class="chip">Profile links</li>
+              <li class="chip">Chat sniper</li>
+            </ul>
+            <a class="feature-link" href="/plugins">See the plugins <span aria-hidden="true">→</span></a>
           </article>
 
           <article class="feature-detail">
@@ -109,8 +119,7 @@ permalink: /features
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a9 9 0 1 0 0 18h1a2 2 0 0 0 0-4h-1a2 2 0 0 1 0-4h3a5 5 0 0 0 0-10h-3Z"/><circle cx="8" cy="9" r="1"/><circle cx="10.5" cy="6.5" r="1"/><circle cx="15" cy="7" r="1"/></svg>
             </span>
             <h3>Themes</h3>
-            <p>Choose a built-in theme, adjust the chat layout, or import your own CSS. Browse the Themes page to see every included look.</p>
-            <a class="feature-link" href="/themes">Browse themes <span aria-hidden="true">→</span></a>
+            <p>Choose a built-in look for Flackle, or keep its original appearance.</p><a class="feature-link" href="/themes">Browse the themes <span aria-hidden="true">→</span></a>
           </article>
 
           <article class="feature-detail">
@@ -143,10 +152,10 @@ permalink: /features
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="7" y="2.5" width="10" height="19" rx="2.2"/><path d="M11 18.5h2"/></svg>
             </span>
             <h3>Android + iOS</h3>
-            <p>Native builds with the same mods and session. Android <span data-release-version="android">Loading…</span>, iOS <span data-release-version="ios">Loading…</span>; iOS 17 or newer.</p>
+            <p>Native builds with the same mods and session. Android <span data-release-version="android">1.0.7</span>, iOS <span data-release-version="ios">1.0.18</span>; iOS 17 or newer.</p>
             <ul class="chip-row" aria-label="Mobile versions">
-              <li class="chip">Android <span data-release-version="android">Loading…</span></li>
-              <li class="chip">iOS <span data-release-version="ios">Loading…</span></li>
+              <li class="chip">Android <span data-release-version="android">1.0.7</span></li>
+              <li class="chip">iOS <span data-release-version="ios">1.0.18</span></li>
               <li class="chip">iOS 17+</li>
             </ul>
             <a class="feature-link" href="/download">Get a build <span aria-hidden="true">→</span></a>
@@ -185,6 +194,6 @@ permalink: /features
     </div>
   </footer>
 
-  <script src="/app.js?v=20261213-1" defer></script>
+  <script src="app.js?v=20261213-5" defer></script>
 </body>
 </html>
