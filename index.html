@@ -6,15 +6,15 @@ permalink: /
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Redvern — A client mod for Flackle</title>
-  <meta name="description" content="Plugins, themes and QuickCSS for the Flackle desktop app, with native Android and iOS builds. Free and open source, with no trackers.">
-  <meta name="theme-color" content="#1a0a0a">
+  <title>Redvern — A little more yours</title>
+  <meta name="description" content="A client mod for Flackle with plugins, themes, QuickCSS and builds for desktop and mobile. Free and open source.">
+  <meta name="theme-color" content="#061a29">
   <meta name="color-scheme" content="dark">
   <link rel="canonical" href="https://redvern.bond/">
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Redvern">
-  <meta property="og:title" content="Redvern — A client mod for Flackle">
-  <meta property="og:description" content="Plugins, themes and QuickCSS for the Flackle desktop app, with native Android and iOS builds. Free and open source.">
+  <meta property="og:title" content="Redvern — A little more yours">
+  <meta property="og:description" content="A client mod for Flackle with plugins, themes, QuickCSS and builds for desktop and mobile.">
   <meta property="og:url" content="https://redvern.bond/">
   <meta property="og:image" content="https://redvern.bond/assets/banner-og.jpg">
   <meta property="og:image:type" content="image/jpeg">
@@ -22,168 +22,92 @@ permalink: /
   <meta property="og:image:height" content="630">
   <meta property="og:image:alt" content="Redvern, a client mod for Flackle">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Redvern — A client mod for Flackle">
-  <meta name="twitter:description" content="Plugins, themes and QuickCSS for Flackle, plus native Android and iOS builds.">
+  <meta name="twitter:title" content="Redvern — A little more yours">
+  <meta name="twitter:description" content="Make your Flackle feel more like your own.">
   <meta name="twitter:image" content="https://redvern.bond/assets/banner-og.jpg">
-  <link rel="icon" href="assets/favicon.png" type="image/png">
-  <link rel="apple-touch-icon" href="assets/app-icon.png">
-  <link rel="preload" href="assets/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="styles.css?v=20261213-2">
-  <noscript>
-    <style>
-      @media (max-width: 760px) {
-        .nav-shell { flex-wrap: wrap; height: auto; min-height: var(--nav-h); padding-top: 10px; row-gap: 0; }
-        .nav-links { display: flex; flex-wrap: wrap; width: 100%; gap: 0 14px; margin-left: 0; padding-bottom: 8px; font-size: 10.5px; }
-        .menu-button, .nav-actions { display: none; }
-      }
-    </style>
-  </noscript>
+  <link rel="icon" href="/assets/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/assets/app-icon.png">
+  <link rel="preload" href="/assets/inter-tight.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css?v=20261214-6">
   <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Organization",
-      "name": "Redvern",
-      "url": "https://redvern.bond/",
-      "logo": "https://redvern.bond/assets/app-icon.png",
-      "description": "A client mod for Flackle, with native Android and iOS builds.",
-      "sameAs": ["https://github.com/Redvern"]
-    }
+    {"@context":"https://schema.org","@type":"Organization","name":"Redvern","url":"https://redvern.bond/","logo":"https://redvern.bond/assets/app-icon.png","description":"An open source client mod for Flackle.","sameAs":["https://github.com/Redvern"]}
   </script>
 </head>
-<body>
+<body class="home-page">
   <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header" data-header>
     <div class="wrap nav-shell">
-      <a class="brand" href="/" aria-label="Redvern, home">
-        <img src="assets/mark.svg" alt="" width="1024" height="1024">
-        <span>redvern</span>
-      </a>
+      <a class="brand" href="/" aria-label="Redvern, home"><img src="/assets/mark.svg" alt="" width="1024" height="1024"><span>redvern</span></a>
       <nav class="nav-links" aria-label="Primary">
-        <a href="/features">Features</a>
-        <a href="/plugins">Plugins</a>
-        <a href="/themes">Themes</a>
-        <a href="/screens">Screens</a>
-        <a href="/download">Download</a>
-        <a href="/faq">FAQ</a>
+        <a href="/features">Features</a><a href="/plugins">Plugins</a><a href="/themes">Themes</a><a href="/screens">Screens</a><a href="/download">Download</a><a href="/faq">FAQ</a>
       </nav>
-      <div class="nav-actions">
-        <button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-menu">
-          <span class="sr-only">open menu</span>
-          <span class="menu-icon" aria-hidden="true"><span></span><span></span></span>
-        </button>
-      </div>
+      <div class="nav-actions"><a class="home-nav-cta" href="/download">Get Redvern <span aria-hidden="true">↗</span></a><button class="menu-button" type="button" aria-expanded="false" aria-controls="mobile-menu"><span class="sr-only">Open menu</span><span class="menu-icon" aria-hidden="true"><span></span><span></span></span></button></div>
     </div>
   </header>
 
   <div class="mobile-menu" id="mobile-menu" hidden>
-    <nav aria-label="Mobile">
-      <a href="/features"><span>Features</span></a>
-      <a href="/plugins"><span>Plugins</span></a>
-      <a href="/themes"><span>Themes</span></a>
-      <a href="/screens"><span>Screens</span></a>
-      <a href="/download"><span>Download</span></a>
-      <a href="/faq"><span>FAQ</span></a>
-    </nav>
-    <div class="mobile-foot">
-      <p>Windows <span data-release-version="windows">1.2.62</span> / Android <span data-release-version="android">1.0.7</span> / iOS <span data-release-version="ios">1.0.18</span></p>
-      <a class="button is-primary" href="/download">Get Redvern</a>
-      <a class="mobile-github" href="https://github.com/Redvern" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a>
-    </div>
+    <nav aria-label="Mobile"><a href="/features"><span>Features</span></a><a href="/plugins"><span>Plugins</span></a><a href="/themes"><span>Themes</span></a><a href="/screens"><span>Screens</span></a><a href="/download"><span>Download</span></a><a href="/faq"><span>FAQ</span></a></nav>
+    <div class="mobile-foot"><p>Windows <span data-release-version="windows">Checking GitHub…</span> / Android <span data-release-version="android">Checking GitHub…</span> / iOS <span data-release-version="ios">Checking GitHub…</span></p><a class="button is-primary" href="/download">Get Redvern</a><a class="mobile-github" href="https://github.com/Redvern" target="_blank" rel="noopener">GitHub <span aria-hidden="true">↗</span></a></div>
   </div>
 
   <main id="main" tabindex="-1">
-    <section class="hero" id="top" tabindex="-1" aria-labelledby="hero-title">
-      <div class="wrap">
-        <div class="hero-logo">
-          <img class="hero-mark" src="assets/app-icon.png" alt="" width="512" height="512" fetchpriority="high">
-          <span class="hero-word">redvern</span>
-        </div>
-        <h1 id="hero-title">A client mod for Flackle.</h1>
-        <p class="hero-sub">Plugins, themes and QuickCSS inside Flackle. Native Android and iOS builds. Free and open source, with no trackers and no account automation.</p>
-        <div class="hero-actions">
-          <a class="button is-primary" href="/download">Download Redvern</a>
-          <a class="button" href="https://flackle.com/invite/AEEA-IEE" target="_blank" rel="noopener">Join the Flackle Server</a>
-          <a class="button" href="https://github.com/Redvern" target="_blank" rel="noopener">View on GitHub</a>
-        </div>
-        <p class="hero-meta">Windows <span data-release-version="windows">1.2.62</span> · Android <span data-release-version="android">1.0.7</span> · iOS <span data-release-version="ios">1.0.18</span> · Free and open source</p>
-      </div>
-    </section>
-
-    <section class="home-explore" aria-labelledby="explore-title">
-      <div class="wrap">
-        <div class="explore-head">
-          <h2 id="explore-title">Take a look around.</h2>
-          <p>Redvern is small on purpose. Each part has its own page.</p>
+    <section class="rv-hero" aria-labelledby="hero-title">
+      <div class="wrap rv-hero-layout">
+        <div class="rv-hero-copy">
+          <p class="rv-eyebrow"><span></span> A client mod for Flackle</p>
+          <h1 id="hero-title">A little more<br><em>yours.</em></h1>
+          <p class="rv-hero-intro">Make your Flackle feel right at home. Add the tools you want, pick a look you love, and leave the rest just how you like it.</p>
+          <div class="rv-hero-actions"><a class="button is-primary" href="/download">Choose your download <span aria-hidden="true">↗</span></a><a class="rv-source-link" href="https://github.com/Redvern/app" target="_blank" rel="noopener">Explore the source <span aria-hidden="true">→</span></a></div>
+          <p class="rv-hero-note">Free and open source <i></i> No account automation</p>
         </div>
 
-        <div class="explore-grid">
-          <a class="explore-card" href="/features">
-            <span class="icon-tile" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg>
-            </span>
-            <h3 class="explore-title">Features</h3>
-            <p class="explore-copy">Plugins, themes, QuickCSS, Cloud Sync, accounts and native builds.</p>
-            <span class="explore-arrow" aria-hidden="true">→</span>
-          </a>
-
-          <a class="explore-card" href="/plugins">
-            <span class="icon-tile" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 3v5M15 3v5M7 8h10v4a5 5 0 0 1-10 0V8ZM12 17v4"/></svg>
-            </span>
-            <h3 class="explore-title">Plugins</h3>
-            <p class="explore-copy">Browse plugins for chat, privacy, appearance and more. Every plugin starts off.</p>
-            <span class="explore-arrow" aria-hidden="true">→</span>
-          </a>
-
-          <a class="explore-card" href="/screens">
-            <span class="icon-tile" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg>
-            </span>
-            <h3 class="explore-title">Screens</h3>
-            <p class="explore-copy">The desktop app, the phones and the browser. See the mod in place.</p>
-            <span class="explore-arrow" aria-hidden="true">→</span>
-          </a>
-
-          <a class="explore-card" href="/download">
-            <span class="icon-tile" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
-            </span>
-            <h3 class="explore-title">Download</h3>
-            <p class="explore-copy">Windows, Android, iOS and the browser. Every release is public.</p>
-            <span class="explore-arrow" aria-hidden="true">→</span>
-          </a>
-
-          <a class="explore-card" href="/faq">
-            <span class="icon-tile" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M9.6 9a2.5 2.5 0 1 1 4 2c-.9.6-1.6 1-1.6 2.2"/><path d="M12 17h.01"/></svg>
-            </span>
-            <h3 class="explore-title">FAQ</h3>
-            <p class="explore-copy">Account safety, settings, updates and the warnings you will see.</p>
-            <span class="explore-arrow" aria-hidden="true">→</span>
-          </a>
+        <div class="rv-hero-art" aria-label="Redvern settings shown inside Flackle">
+          <div class="rv-art-backdrop"></div>
+          <div class="rv-orbit rv-orbit-outer"></div><div class="rv-orbit rv-orbit-inner"></div>
+          <div class="rv-emblem"><img src="/assets/mark.svg" alt="" width="1024" height="1024"><span>REDVERN<br>FOR FLACKLE</span></div>
+          <figure class="rv-product-shot"><img src="/assets/windows.png" alt="Redvern's plugin, theme, QuickCSS and sync controls in the Flackle desktop app" width="1280" height="1280" fetchpriority="high"><figcaption><span><i></i> Redvern settings</span><span>Windows</span></figcaption></figure>
+          <div class="rv-art-caption"><span>01</span> BUILT AROUND YOUR ROUTINE</div>
         </div>
       </div>
+      <div class="rv-platform-bar"><div class="wrap"><span class="rv-platform-label">ONE MOD, YOUR WAY</span><span class="rv-platform-item"><b>Windows</b><i data-release-version="windows">Checking GitHub…</i></span><span class="rv-platform-item"><b>Android</b><i data-release-version="android">Checking GitHub…</i></span><span class="rv-platform-item"><b>iOS</b><i data-release-version="ios">Checking GitHub…</i></span><a href="/download">Find your version <span aria-hidden="true">→</span></a></div></div>
     </section>
+
+    <section class="rv-intro" aria-labelledby="intro-title"><div class="wrap rv-intro-grid"><p class="rv-section-label">A few thoughtful extras</p><div><h2 id="intro-title">The familiar,<br>with a little <em>more.</em></h2><p>Redvern brings the settings together in one small place. Turn on what helps, change what you see, and keep Flackle feeling like Flackle.</p></div></div></section>
+
+    <section class="rv-collections" aria-label="Make Flackle your own"><div class="wrap rv-collection-grid">
+      <a class="rv-collection rv-collection-plugins" href="/plugins"><span class="rv-collection-top"><i>01</i> SMALL TOOLS, BIG RELIEF</span><span class="rv-collection-symbol" aria-hidden="true">✳</span><h3>Less friction<br>in your <em>day.</em></h3><p>Useful extras for messages, media, shortcuts and the things you do on repeat.</p><span class="rv-collection-link">Explore plugins <b aria-hidden="true">↗</b></span></a>
+      <a class="rv-collection rv-collection-themes" href="/themes"><span class="rv-collection-top"><i>02</i> MAKE IT FEEL LIKE YOU</span><span class="rv-palette" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><h3>A different<br>kind of <em>mood.</em></h3><p>Set the tone with a built-in theme, then change it whenever you feel like it.</p><span class="rv-collection-link">Find a theme <b aria-hidden="true">↗</b></span></a>
+      <a class="rv-collection rv-collection-tune" href="/features"><span class="rv-collection-top"><i>03</i> YOUR OWN FINISHING TOUCH</span><span class="rv-code-mark" aria-hidden="true">{ }</span><h3>Just the right<br>amount of <em>you.</em></h3><p>QuickCSS and personal settings, right where you need them.</p><span class="rv-collection-link">See all features <b aria-hidden="true">↗</b></span></a>
+    </div></section>
+
+    <section class="rv-preview" aria-labelledby="preview-title"><div class="wrap rv-preview-grid"><div class="rv-preview-copy"><p class="rv-section-label">Comfortably familiar</p><h2 id="preview-title">It still feels<br>like <em>Flackle.</em></h2><p>Your conversations stay where they are. Redvern adds a settings panel alongside Flackle, so your customizations are easy to reach and easy to change.</p><a class="rv-source-link" href="/screens">See it on every screen <span aria-hidden="true">→</span></a></div><figure class="rv-preview-shot"><img src="/assets/windows.png" alt="The Redvern settings panel alongside the Flackle chat app" width="1280" height="1280" loading="lazy"><figcaption>PLUGINS, THEMES, QUICKCSS — ALL IN ONE PLACE</figcaption></figure></div></section>
+
+    <section class="rv-mobile" aria-labelledby="mobile-title"><div class="wrap rv-mobile-panel"><div class="rv-mobile-copy"><p class="rv-section-label">At home on mobile, too</p><h2 id="mobile-title">Your chats<br>go <em>with you.</em></h2><p>Use Redvern on desktop, Android or iOS. Pick the build that works for your device.</p><a class="button rv-mobile-button" href="/download">See mobile downloads <span aria-hidden="true">↗</span></a></div><div class="rv-mobile-visual"><div class="rv-mobile-halo"></div><figure><img src="/assets/android.png" alt="Redvern settings on an Android phone" width="500" height="1000" loading="lazy"><figcaption>REDVERN FOR ANDROID</figcaption></figure><span class="rv-mobile-aside">YOUR FLACKLE.<br>WHEREVER.</span></div></div></section>
+
+    <section class="rv-safety" aria-labelledby="safety-title"><div class="wrap rv-safety-grid"><div><p class="rv-section-label">Before you install</p><h2 id="safety-title">A few straight<br><em>answers.</em></h2><a class="rv-source-link" href="/faq">Read the full FAQ <span aria-hidden="true">→</span></a></div><div class="rv-answer-list"><article><span>01</span><div><h3>Is Redvern free?</h3><p>Yes. Redvern is free and open source. You can read the code on GitHub.</p></div></article><article><span>02</span><div><h3>Does it change Flackle's files?</h3><p>Redvern runs alongside Flackle and keeps its settings in its own data directory.</p></div></article><article><span>03</span><div><h3>Is any client mod risk-free?</h3><p>No. Flackle's terms restrict client modification broadly. Read the details before you decide.</p></div></article></div></div></section>
+
+    <section class="rv-get"><div class="wrap rv-get-inner"><div><p class="rv-section-label">Whenever you’re ready</p><h2>A little more<br><em>yours.</em></h2></div><div><p>Pick your device, choose your build, and make Flackle feel right at home.</p><a class="button is-primary" href="/download">Get Redvern <span aria-hidden="true">↗</span></a></div><div class="rv-get-mark" aria-hidden="true"><img src="/assets/mark.svg" alt="" width="1024" height="1024"></div></div></section>
   </main>
 
   <footer class="site-footer">
-    <div class="wrap footer-inner">
-      <p class="footer-fine">© <span data-year>2026</span> Redvern — <a href="https://github.com/Redvern/app" target="_blank" rel="noopener">source code</a>. Flackle is a trademark of Folkward LLC. Redvern is not affiliated with or endorsed by Flackle.</p>
-      <div class="footer-icons">
-        <a class="footer-icon" href="https://github.com/Redvern" target="_blank" rel="noopener" aria-label="Redvern on GitHub">
-          <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.01 8.01 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
-        </a>
-        <a class="footer-icon" href="https://flackle.com/invite/AEEA-IEE" target="_blank" rel="noopener" aria-label="Join the Flackle server">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 3h16a2 2 0 012 2v9a2 2 0 01-2 2H8l-5 4V5a2 2 0 012-2zm2 4v2h12V7H6zm0 4v2h8v-2H6z"/></svg>
-        </a>
-        <a class="footer-icon" href="https://github.com/Redvern/app/issues" target="_blank" rel="noopener" aria-label="Report a bug">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a4 4 0 00-4 4v1H6a1 1 0 000 2h2v2H5a1 1 0 000 2h3v2H6a1 1 0 000 2h2a4 4 0 008 0h2a1 1 0 000-2h-2v-2h3a1 1 0 000-2h-3V9h2a1 1 0 000-2h-2V6a4 4 0 00-4-4zm-2 5V6a2 2 0 114 0v1h-4z"/></svg>
-        </a>
-      </div>
+  <div class="wrap footer-main">
+    <div class="footer-brand-block">
+      <a class="footer-brand" href="/" aria-label="Redvern home"><img src="/assets/mark.svg" alt="" width="1024" height="1024"><span>redvern</span></a>
+      <p>A client mod for Flackle. Make it feel like yours.</p>
     </div>
-  </footer>
-
-  <script src="app.js?v=20261213-5" defer></script>
+    <nav class="footer-nav" aria-label="Explore Redvern">
+      <h2>Explore</h2><a href="/">Home</a><a href="/features">Features</a><a href="/plugins">Plugins</a><a href="/themes">Themes</a><a href="/screens">Screens</a><a href="/faq">FAQ</a>
+    </nav>
+    <nav class="footer-nav" aria-label="Get Redvern">
+      <h2>Get Redvern</h2><a href="/download">Downloads</a><a href="https://github.com/Redvern/app" target="_blank" rel="noopener">Source code</a><a href="https://github.com/Redvern/app/issues" target="_blank" rel="noopener">Report an issue</a><a href="https://flackle.com/invite/AEEA-IEE" target="_blank" rel="noopener">Flackle community</a>
+    </nav>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>© <span data-year>2026</span> Redvern. Flackle is a trademark of Folkward LLC. Redvern is not affiliated with or endorsed by Flackle.</p>
+    <a href="https://github.com/Redvern" target="_blank" rel="noopener">Redvern on GitHub ↗</a>
+  </div>
+</footer>
+  <script src="/app.js?v=20261214-2" defer></script>
 </body>
 </html>
